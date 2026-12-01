@@ -57,6 +57,11 @@ jobs:
             adb shell wm size 1440x3120
             adb shell wm density 560
             gradle :app:connectedDebugAndroidTest --stacktrace
+            # Instrumentation can uninstall the app under test when it finishes.
+            # Install the APK explicitly before taking both screen captures.
+            gradle :app:assembleDebug --stacktrace
+            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            adb shell pm path com.miupiu.zveryata
             mkdir -p app/build/screenshots/v2
             adb shell am force-stop com.miupiu.zveryata
             adb shell am start -n com.miupiu.zveryata/.MainActivity
