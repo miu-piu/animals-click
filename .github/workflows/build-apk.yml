@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: zveryata-build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,8 +34,24 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Sync approved animal photos and icon
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install image conversion test dependency
+        run: python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+
+      - name: Stage pinned legacy preview photos
         run: python3 scripts/sync_assets.py
+
+      - name: Stage unified Zveryata 2.0 runtime catalog
+        run: python3 scripts/package_content_v2.py --mode preview
+
+      - name: Validate Zveryata 2.0 catalog and preview bundle
+        run: python3 scripts/validate_catalog_v2.py
+
+      - name: Test content contracts and safe release packaging
+        run: python3 -m unittest discover -s tests -p 'test_*v2.py' -v
 
       - name: Verify exact source asset count
         run: |
@@ -49,6 +69,9 @@ jobs:
       - name: Run Android lint
         run: gradle :app:lintDebug --stacktrace
 
+      - name: Compile Android UI instrumentation tests
+        run: gradle :app:assembleDebugAndroidTest --stacktrace
+
       - name: Build debug APK
         run: gradle :app:assembleDebug --stacktrace
 
@@ -57,10 +80,18 @@ jobs:
           test "$(unzip -l app/build/outputs/apk/debug/app-debug.apk | awk '/assets\/images\/.*\.webp$/ {count++} END {print count+0}')" -eq 59
           unzip -l app/build/outputs/apk/debug/app-debug.apk | grep -q 'assets/images/01-arich.webp'
 
-      - name: Upload installable APK
+      - name: Prepare the 59-photo installable APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Zveryata-2.0-59photos-debug.apk
+          sha256sum dist/Zveryata-2.0-59photos-debug.apk > dist/Zveryata-2.0-59photos-debug.apk.sha256
+
+      - name: Upload installable 59-photo APK
         uses: actions/upload-artifact@v4
         with:
-          name: zveryata-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: zveryata-v2-59photos-debug
+          path: dist/*
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 30
