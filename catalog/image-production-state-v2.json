@@ -186,6 +186,12 @@
       "original_sha256": "3200599cf5454e10fa3fa7e4a3e6594788c2f99a1fedddc0f9e532aec526304e",
       "status": "generated_pending_review",
       "notes": "Взрослый гусь целиком, видны длинная шея, клюв, хвост и перепончатые лапы. 941×1672."
+    },
+    "gosling": {
+      "original": "assets-v2/originals/gosling.png",
+      "original_sha256": "fd5ff66c920095ba8db2fa8a7858936b3df97b2de961a8b603794302891670bb",
+      "status": "generated_pending_review",
+      "notes": "Гусёнок целиком, хорошо видны удлинённая шея, пух и обе лапки. 941×1672."
     }
   },
   "blocked": {}
