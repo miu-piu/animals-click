@@ -366,6 +366,12 @@
       "original_sha256": "1bc3b0c3d79c114aed7be09a57cef8f37ae2ee2be69f261be578d7f5cd5952f4",
       "status": "generated_pending_review",
       "notes": "Жираф в полный рост от рожек до копыт, хорошо различимы длинная шея и пятна. 941×1672."
+    },
+    "zebra": {
+      "original": "assets-v2/originals/zebra.png",
+      "original_sha256": "d1a64109ad6a382ca39a421d291a49325b8bb965570661c5891de6c799a3fb7d",
+      "status": "generated_pending_review",
+      "notes": "Равнинная зебра в полный рост, отчётливые полосы, короткая грива, хвост и копыта в кадре. 941×1672."
     }
   },
   "blocked": {
