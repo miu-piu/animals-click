@@ -78,6 +78,12 @@
       "original_sha256": "e9da4a9945b3075c6d28489faf9cde9ead496cf8a5379644160171e4b3dd4c92",
       "status": "generated_pending_review",
       "notes": "Взрослая корова, видны рога, вымя, хвост и четыре ноги. Ухо близко к краю кадра. 941×1672."
+    },
+    "bull": {
+      "original": "assets-v2/originals/bull.png",
+      "original_sha256": "34aa4c5a3518187a19c97bb9247c4c46e1e8c525f7972712bc0d13c539b9bff1",
+      "status": "generated_pending_review",
+      "notes": "Взрослый бык целиком, рога и копыта в кадре, хвост частично за ногой. 941×1672."
     }
   },
   "blocked": {}
