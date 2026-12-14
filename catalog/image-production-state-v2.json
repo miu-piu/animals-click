@@ -258,6 +258,12 @@
       "original_sha256": "96cb471b8ec2d7a51e81f82ba4591a11dd70c2bb48932491b9352bdcfa89c458",
       "status": "generated_pending_review",
       "notes": "Дикий кабан целиком, видны щетина, вытянутое рыло, клыки и копыта. 941×1672."
+    },
+    "lynx": {
+      "original": "assets-v2/originals/lynx.png",
+      "original_sha256": "73b8df7458e0e6e8bb97fe5c5ff0ffd9e5c90b6aee51069b228f95b4d69eddeb",
+      "status": "generated_pending_review",
+      "notes": "Евразийская рысь целиком, видны кисточки на ушах, широкие лапы и короткий хвост. 941×1672."
     }
   },
   "blocked": {}
