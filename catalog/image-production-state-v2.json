@@ -564,6 +564,12 @@
       "original_sha256": "cefccbf39a7b13f78984a2d57a2e933bd960508664679f5cb7b6cbb3eda9d4eb",
       "status": "generated_pending_review",
       "notes": "Скат-хвостокол на песчаном дне. Диск и длинный тонкий хвост полностью в кадре. 941×1672."
+    },
+    "walrus": {
+      "original": "assets-v2/originals/walrus.png",
+      "original_sha256": "885582187cfb09e3c809682064902294683a0ff37578636a2ad92538a3e2f888",
+      "status": "generated_pending_review",
+      "notes": "Морж на льду. На втором кадре оба бивня и ласты видны, слева небольшой отступ. 941×1672."
     }
   },
   "blocked": {
