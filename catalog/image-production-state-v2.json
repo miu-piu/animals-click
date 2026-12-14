@@ -504,6 +504,12 @@
       "original_sha256": "81837af2b6e4fad97f3d4e7d4a7e74e18583b0825aa66ba5a06c9220b6ac366b",
       "status": "generated_pending_review",
       "notes": "Песец в зимнем меху. Видны маленькие уши, лапы и весь пушистый хвост. 941×1672."
+    },
+    "reindeer": {
+      "original": "assets-v2/originals/reindeer.png",
+      "original_sha256": "12b015e8e68e0b7cf6b031849baed95cd8fa6f4d4059a5ff6f656e7e4aefc0fa",
+      "status": "generated_pending_review",
+      "notes": "Северный олень в полный рост. Рога и копыта полностью в кадре. 941×1672."
     }
   },
   "blocked": {
