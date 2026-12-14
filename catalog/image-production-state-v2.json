@@ -801,10 +801,6 @@
     }
   },
   "blocked": {
-    "crocodile": {
-      "attempts": 3,
-      "reason": "tail_obscured_or_cropped_and_uncertain_hind_foot_anatomy"
-    },
     "crayfish": {
       "attempts": 3,
       "reason": "long_antenna_cropped_in_all_three_attempts"
@@ -836,6 +832,10 @@
     "scorpion": {
       "attempts": 4,
       "reason": "four_pairs_of_walking_legs_not_distinguishable"
+    },
+    "crocodile": {
+      "attempts": 4,
+      "reason": "tail_tip_merges_into_sand_forefoot_uncertain"
     }
   }
 }
