@@ -288,6 +288,12 @@
       "original_sha256": "e704244a3b4d145e3e1d32f7a7b7d8ea6540a691bbeb05d223ba72894dc381f1",
       "status": "generated_pending_review",
       "notes": "Речная выдра целиком, видны усы и сужающийся хвост. Второй кадр без постороннего значка. 941×1672."
+    },
+    "ferret": {
+      "original": "assets-v2/originals/ferret.png",
+      "original_sha256": "46905548620597959870d9dbe594bffe3582a12860dbfd5c1636b038a0aa4029",
+      "status": "generated_pending_review",
+      "notes": "Лесной хорёк целиком, видны маска на морде, тёмные лапы и хвост. 941×1672."
     }
   },
   "blocked": {}
