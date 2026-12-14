@@ -732,6 +732,12 @@
       "original_sha256": "41aaec59cc81f1569c91fd6e54c0a5ba94a020e68296dd5a2835e7c5e16f748c",
       "status": "generated_pending_review",
       "notes": "Семиточечная божья коровка на листе. Три пятна на ближнем надкрылье и общее пятно у основания, дальнее надкрылье видно частично. 941×1672."
+    },
+    "dragonfly": {
+      "original": "assets-v2/originals/dragonfly.png",
+      "original_sha256": "6651a4fb7ba182e407fa40f05b545445f3f30a31818938454ef94cd2aef6b49d",
+      "status": "generated_pending_review",
+      "notes": "Стрекоза на травинке. Все четыре прозрачных крыла и длинное брюшко в кадре. 941×1672."
     }
   },
   "blocked": {
