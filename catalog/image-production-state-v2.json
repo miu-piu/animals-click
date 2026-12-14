@@ -168,6 +168,12 @@
       "original_sha256": "8f09fe7c3cf142e073d1977dfebe90075f7b1d38f1b86f44a9f81744d8f0809a",
       "status": "generated_pending_review",
       "notes": "Цыплёнок целиком, хорошо различимы пух, клюв и обе лапки. 941×1672."
+    },
+    "duck": {
+      "original": "assets-v2/originals/duck.png",
+      "original_sha256": "70a3d169df468b5e876e85354559c22eb815dafd483d3a57ce36a265db1bd5ee",
+      "status": "generated_pending_review",
+      "notes": "Взрослая домашняя утка целиком, отчётливо видны плоский клюв и перепончатые лапы. 941×1672."
     }
   },
   "blocked": {}
