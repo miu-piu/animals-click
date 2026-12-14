@@ -450,6 +450,12 @@
       "original_sha256": "7bbefd9c2dccd677434031b2da0bcf2ff2d4ef2a2296cc59eb51d972093a7ac3",
       "status": "generated_pending_review",
       "notes": "Взрослый вомбат целиком. Хорошо видны массивный корпус и короткие лапы. 941×1672."
+    },
+    "platypus": {
+      "original": "assets-v2/originals/platypus.png",
+      "original_sha256": "11ded32e7d327150015f8d1884eceb8c0900896f784a62e3b7eb43a7cf10e802",
+      "status": "generated_pending_review",
+      "notes": "Утконос у воды, третья попытка. Клюв и плоский хвост целиком, на ближних лапах различимы перепонки. 941×1672."
     }
   },
   "blocked": {
