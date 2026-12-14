@@ -498,6 +498,12 @@
       "original_sha256": "254aa297626777424110c7c929cfcb5b3d0525ba696039b40834156c53d0e36d",
       "status": "generated_pending_review",
       "notes": "Белый медведь целиком на снегу. Силуэт различим на фоне воды и неба. 941×1672."
+    },
+    "arctic_fox": {
+      "original": "assets-v2/originals/arctic_fox.png",
+      "original_sha256": "81837af2b6e4fad97f3d4e7d4a7e74e18583b0825aa66ba5a06c9220b6ac366b",
+      "status": "generated_pending_review",
+      "notes": "Песец в зимнем меху. Видны маленькие уши, лапы и весь пушистый хвост. 941×1672."
     }
   },
   "blocked": {
