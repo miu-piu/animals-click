@@ -660,6 +660,12 @@
       "original_sha256": "6a2d7cd4ea92b091cec3f88c18b69e97ead6b19eaba4e601af8e4ec04db15c3e",
       "status": "generated_pending_review",
       "notes": "Большой пёстрый дятел на стволе. Видны прямой клюв, красный затылок и подхвостье. 941×1672."
+    },
+    "cuckoo": {
+      "original": "assets-v2/originals/cuckoo.png",
+      "original_sha256": "d3f4b692552dd4876d1cf70014edfcb082ee50e6e81055ee1b76d64f8047df83",
+      "status": "generated_pending_review",
+      "notes": "Обыкновенная кукушка на ветке. Хорошо видны поперечные полосы на брюшке и длинный хвост. 941×1672."
     }
   },
   "blocked": {
