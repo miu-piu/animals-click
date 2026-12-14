@@ -636,6 +636,12 @@
       "original_sha256": "b29a1ac4676735bd34aba99389c57421ed9766dab861de5aa6c1b5a4d86a1885",
       "status": "generated_pending_review",
       "notes": "Сорока на ветке. Видны белые бока, переливы на крыле и весь длинный хвост. 941×1672."
+    },
+    "owl": {
+      "original": "assets-v2/originals/owl.png",
+      "original_sha256": "f18c56577c795bf29f2499c1e5fe44b074c7ef47d16773a8440614c5cbaac0b9",
+      "status": "generated_pending_review",
+      "notes": "Неясыть на ветке. Видны округлый лицевой диск, тёмные глаза, когти и конец хвоста. 941×1672."
     }
   },
   "blocked": {
