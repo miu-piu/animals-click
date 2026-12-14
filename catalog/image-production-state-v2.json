@@ -792,6 +792,12 @@
       "original_sha256": "563ed3cf05905a2f34e6e482ccb1a27ef25dd55986fb081a55f2932c9918769d",
       "status": "generated_pending_review",
       "notes": "Прыткая ящерица целиком, хорошо видны пятнистые бока и хвост. Дальняя задняя лапа частично скрыта. 941×1672."
+    },
+    "chameleon": {
+      "original": "assets-v2/originals/chameleon.png",
+      "original_sha256": "7ca0b852336f0822530239d1b3be0da3772f157fc830c692b856dc771c226ae5",
+      "status": "generated_pending_review",
+      "notes": "Взрослый хамелеон на ветке. В кадре все четыре лапы, гребень и свёрнутый хвост. 941×1672."
     }
   },
   "blocked": {
