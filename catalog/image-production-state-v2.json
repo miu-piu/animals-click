@@ -762,6 +762,12 @@
       "original_sha256": "f90f03e0d8ab82af2a024b37e9202b5cd2779b548fc670046e79bb275f72e2b3",
       "status": "generated_pending_review",
       "notes": "Паук-крестовик целиком на паутине. Видны восемь ног и крест на брюшке. 941×1672."
+    },
+    "mosquito": {
+      "original": "assets-v2/originals/mosquito.png",
+      "original_sha256": "a3d6da0f31e3a00cd6f7de0a37815a972077f954260d2c8f78753fe45cea7258",
+      "status": "generated_pending_review",
+      "notes": "Взрослый комар целиком на листе. Видны шесть ног, дальняя передняя визуально пересекается с хоботком. 941×1672."
     }
   },
   "blocked": {
