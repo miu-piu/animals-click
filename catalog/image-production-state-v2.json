@@ -768,6 +768,12 @@
       "original_sha256": "a3d6da0f31e3a00cd6f7de0a37815a972077f954260d2c8f78753fe45cea7258",
       "status": "generated_pending_review",
       "notes": "Взрослый комар целиком на листе. Видны шесть ног, дальняя передняя визуально пересекается с хоботком. 941×1672."
+    },
+    "caterpillar": {
+      "original": "assets-v2/originals/caterpillar.png",
+      "original_sha256": "8f2c58829a5ac204849d3471bb1b4c7c09b8020955d31d968d8fb05d194092d4",
+      "status": "generated_pending_review",
+      "notes": "Гусеница махаона целиком на стебле, видны характерные чёрные полосы и оранжевые пятна. 941×1672."
     }
   },
   "blocked": {
