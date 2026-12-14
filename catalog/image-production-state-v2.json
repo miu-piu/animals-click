@@ -318,6 +318,12 @@
       "original_sha256": "633f241e2106c4d15be1c663a59ae245ea68707dcc374c1faffb6f90a3d3859f",
       "status": "generated_pending_review",
       "notes": "Взрослый леопард в полный рост, пятна на шерсти различимы, хвост и лапы в кадре. 941×1672."
+    },
+    "snow_leopard": {
+      "original": "assets-v2/originals/snow_leopard.png",
+      "original_sha256": "969f4abd7d2c0e392a6114db187fa953c338b1764a5e98dacd221cdbebd6d0ec",
+      "status": "generated_pending_review",
+      "notes": "Ирбис целиком, видны четыре широкие лапы и толстый хвост с загнутым концом. Четвёртый кадр. 941×1672."
     }
   },
   "blocked": {
