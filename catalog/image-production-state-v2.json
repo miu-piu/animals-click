@@ -696,6 +696,10 @@
     "octopus": {
       "attempts": 3,
       "reason": "arm_count_uncertain_or_arm_cropped"
+    },
+    "peacock": {
+      "attempts": 3,
+      "reason": "train_cropped_in_all_three_attempts"
     }
   }
 }
