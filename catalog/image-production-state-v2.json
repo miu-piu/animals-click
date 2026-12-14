@@ -534,6 +534,12 @@
       "original_sha256": "503f19a56a85ec7d95a638b183072e13ffc46e0d83b829602a9dad8ade7e515b",
       "status": "generated_pending_review",
       "notes": "Зелёная лягушка целиком у воды. Видны пятнистая кожа, глаза и сложенные задние конечности сбоку. 941×1672."
+    },
+    "pike": {
+      "original": "assets-v2/originals/pike.png",
+      "original_sha256": "b83decb6555946adb165a53282f56203d6d0f66370e07156fbbf0e1a125168a9",
+      "status": "generated_pending_review",
+      "notes": "Щука в профиль под водой. Вытянутая голова, плавники и хвост целиком в кадре. 941×1672."
     }
   },
   "blocked": {
