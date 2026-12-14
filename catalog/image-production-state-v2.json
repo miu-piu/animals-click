@@ -546,6 +546,12 @@
       "original_sha256": "d4f0dd4f62b4fd9a59c0b0b554e62f9049294fe75be1135b40e0ac97e62cf2ea",
       "status": "generated_pending_review",
       "notes": "Европейский сом на мелководье. На третьем кадре оба длинных уса и хвост полностью видны. 941×1672."
+    },
+    "crucian_carp": {
+      "original": "assets-v2/originals/crucian_carp.png",
+      "original_sha256": "6ce2551a11a65c0e0863a8c7aedc550fbca0aa12f91d28dce283112563d7940b",
+      "status": "generated_pending_review",
+      "notes": "Серебряный карась в профиль. Видны чешуя и плавники, голова и хвост близко к краям. 941×1672."
     }
   },
   "blocked": {
