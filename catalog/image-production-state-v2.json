@@ -618,6 +618,12 @@
       "original_sha256": "7515de972149369e42d358c6b62c70658d402c6b2024c9db964e51ca4d29bc1e",
       "status": "generated_pending_review",
       "notes": "Домовый воробей на ветке. Видны клюв, чёрное горло, обе лапы и весь хвост. 941×1672."
+    },
+    "pigeon": {
+      "original": "assets-v2/originals/pigeon.png",
+      "original_sha256": "32aa14dffeaacf3be8d67bad0a8b7223195c2daec0d36a63ffca0e7aac1afd18",
+      "status": "generated_pending_review",
+      "notes": "Сизый голубь в полный рост. Видны переливы на шее и две полосы на крыле. 941×1672."
     }
   },
   "blocked": {
