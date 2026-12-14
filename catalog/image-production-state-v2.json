@@ -12,6 +12,12 @@
       "original_sha256": "7b06d8295a9f4e5ba8b9318ebee2c0cdcb861872724db237d2e936e3f8eb5e3b",
       "status": "generated_pending_review",
       "notes": "Взрослая кошка целиком, видны уши, лапы и хвост. 941×1672."
+    },
+    "kitten": {
+      "original": "assets-v2/originals/kitten.png",
+      "original_sha256": "072cc26bb30bd98fe851409ce97551c9ff93b2ad651306bf80d02f7e3e355f98",
+      "status": "generated_pending_review",
+      "notes": "Котёнок целиком, хорошо видны детские пропорции и хвост. 941×1672."
     }
   },
   "blocked": {}
