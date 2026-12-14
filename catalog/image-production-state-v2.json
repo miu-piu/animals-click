@@ -600,6 +600,12 @@
       "original_sha256": "e7f4e79810e023f8c1adcdba39e6673b4001c6888cecddebe41e9cb8c382db10",
       "status": "generated_pending_review",
       "notes": "Морской конёк в профиль. Видны трубчатое рыло, спинной плавник и хвост, обвивающий водоросль. 941×1672."
+    },
+    "sea_turtle": {
+      "original": "assets-v2/originals/sea_turtle.png",
+      "original_sha256": "0bfe8370ddec08f8921b6e3109db9bc324670b7a5cd84f91a3367a8e8a07c1f5",
+      "status": "generated_pending_review",
+      "notes": "Зелёная морская черепаха в воде. Видны голова, весь панцирь и четыре ласта. 941×1672."
     }
   },
   "blocked": {
