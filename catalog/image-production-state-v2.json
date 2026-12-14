@@ -522,6 +522,12 @@
       "original_sha256": "ddf669f6c5f22af4babd3eb42f1bd744e7323d8e70a31f327f3b84afa6f35960",
       "status": "generated_pending_review",
       "notes": "Фенек на песке. Крупные уши, лапы и тёмный кончик хвоста полностью видны. 941×1672."
+    },
+    "jerboa": {
+      "original": "assets-v2/originals/jerboa.png",
+      "original_sha256": "b9013db425343cbfba91046fed278eadad830f1a36feb3826cecbb39a9533f78",
+      "status": "generated_pending_review",
+      "notes": "Тушканчик целиком. Хорошо видны удлинённые задние лапы и контрастная кисточка на хвосте. 941×1672."
     }
   },
   "blocked": {
