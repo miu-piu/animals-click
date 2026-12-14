@@ -654,6 +654,12 @@
       "original_sha256": "2d61fda4236008fe52160d3abdb704302a91306fbdefc25bbcc8e67dca7c1a2a",
       "status": "generated_pending_review",
       "notes": "Белый аист в полный рост. Длинный клюв и ноги в кадре, пальцы частично в траве. 941×1672."
+    },
+    "woodpecker": {
+      "original": "assets-v2/originals/woodpecker.png",
+      "original_sha256": "6a2d7cd4ea92b091cec3f88c18b69e97ead6b19eaba4e601af8e4ec04db15c3e",
+      "status": "generated_pending_review",
+      "notes": "Большой пёстрый дятел на стволе. Видны прямой клюв, красный затылок и подхвостье. 941×1672."
     }
   },
   "blocked": {
