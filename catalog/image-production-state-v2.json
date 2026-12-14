@@ -702,6 +702,12 @@
       "original_sha256": "75b48938cdf47c1307234e772ebfd2ec9985cded35bbfe4bbe3976eb02967bbb",
       "status": "generated_pending_review",
       "notes": "Серебристая чайка в профиль. Видны розовые лапы, серые крылья и красное пятно на клюве. 941×1672."
+    },
+    "bullfinch": {
+      "original": "assets-v2/originals/bullfinch.png",
+      "original_sha256": "d1efc767e06a33a46f7b68fedf01dba61dcf32bdfa6a74607ecd7db1f2aed4d0",
+      "status": "generated_pending_review",
+      "notes": "Взрослый самец снегиря на ветке. Хорошо видны красная грудь, чёрная шапочка и короткий клюв. 941×1672."
     }
   },
   "blocked": {
