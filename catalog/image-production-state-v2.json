@@ -580,6 +580,10 @@
     "whale": {
       "attempts": 3,
       "reason": "breaching_with_tail_hidden_underwater"
+    },
+    "shark": {
+      "attempts": 3,
+      "reason": "incorrect_or_indistinct_gill_slit_count"
     }
   }
 }
