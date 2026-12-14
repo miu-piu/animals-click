@@ -510,6 +510,12 @@
       "original_sha256": "12b015e8e68e0b7cf6b031849baed95cd8fa6f4d4059a5ff6f656e7e4aefc0fa",
       "status": "generated_pending_review",
       "notes": "Северный олень в полный рост. Рога и копыта полностью в кадре. 941×1672."
+    },
+    "camel": {
+      "original": "assets-v2/originals/camel.png",
+      "original_sha256": "6dd6749591ea1fa1c9dc5e60750a941ad6b8f3e9a43db7d550e57feaf93fda99",
+      "status": "generated_pending_review",
+      "notes": "Взрослый двугорбый верблюд целиком. Оба горба отчётливо разделены. 941×1672."
     }
   },
   "blocked": {
