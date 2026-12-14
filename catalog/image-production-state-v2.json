@@ -612,6 +612,12 @@
       "original_sha256": "f8442da5408e41403211220a34e4ea347047d13edfbf0eb3877d90d3432bb61e",
       "status": "generated_pending_review",
       "notes": "Рыба-клоун в профиль. Видны три белые полосы, плавники и хвост. 941×1672."
+    },
+    "sparrow": {
+      "original": "assets-v2/originals/sparrow.png",
+      "original_sha256": "7515de972149369e42d358c6b62c70658d402c6b2024c9db964e51ca4d29bc1e",
+      "status": "generated_pending_review",
+      "notes": "Домовый воробей на ветке. Видны клюв, чёрное горло, обе лапы и весь хвост. 941×1672."
     }
   },
   "blocked": {
