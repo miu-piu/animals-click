@@ -84,6 +84,12 @@
       "original_sha256": "34aa4c5a3518187a19c97bb9247c4c46e1e8c525f7972712bc0d13c539b9bff1",
       "status": "generated_pending_review",
       "notes": "Взрослый бык целиком, рога и копыта в кадре, хвост частично за ногой. 941×1672."
+    },
+    "calf": {
+      "original": "assets-v2/originals/calf.png",
+      "original_sha256": "3fb46012db82db2a2b2234bbd462d278aa16feae4698df5382b224e68838fc55",
+      "status": "generated_pending_review",
+      "notes": "Телёнок в полный рост, видны детские пропорции, трава частично закрывает копыта. 941×1672."
     }
   },
   "blocked": {}
