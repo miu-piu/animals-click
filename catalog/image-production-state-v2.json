@@ -180,6 +180,12 @@
       "original_sha256": "6b2a6615a71d0f1bdab1be6fe3339c5624930be0fe53b5775bed1a4320135c03",
       "status": "generated_pending_review",
       "notes": "Утёнок целиком, хорошо видны пух, широкий клюв и перепонки на лапках. 941×1672."
+    },
+    "goose": {
+      "original": "assets-v2/originals/goose.png",
+      "original_sha256": "3200599cf5454e10fa3fa7e4a3e6594788c2f99a1fedddc0f9e532aec526304e",
+      "status": "generated_pending_review",
+      "notes": "Взрослый гусь целиком, видны длинная шея, клюв, хвост и перепончатые лапы. 941×1672."
     }
   },
   "blocked": {}
