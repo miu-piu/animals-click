@@ -66,6 +66,12 @@
       "original_sha256": "1806d0cf1a7460900b036e6cbe8362ce49edf1f3320581cca432959fa236ebb8",
       "status": "generated_pending_review",
       "notes": "Золотая рыбка целиком, плавники различимы. Кончик хвоста близко к правому краю. 941×1672."
+    },
+    "tortoise": {
+      "original": "assets-v2/originals/tortoise.png",
+      "original_sha256": "27059c43b3fc3d2cc432443b22913c5d2cda06a177b1d296db3ef5527ff77694",
+      "status": "generated_pending_review",
+      "notes": "Сухопутная черепаха, панцирь и голова хорошо различимы. Передняя лапа близко к правому краю. 941×1672."
     }
   },
   "blocked": {}
