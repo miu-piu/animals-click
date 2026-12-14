@@ -516,6 +516,12 @@
       "original_sha256": "6dd6749591ea1fa1c9dc5e60750a941ad6b8f3e9a43db7d550e57feaf93fda99",
       "status": "generated_pending_review",
       "notes": "Взрослый двугорбый верблюд целиком. Оба горба отчётливо разделены. 941×1672."
+    },
+    "fennec": {
+      "original": "assets-v2/originals/fennec.png",
+      "original_sha256": "ddf669f6c5f22af4babd3eb42f1bd744e7323d8e70a31f327f3b84afa6f35960",
+      "status": "generated_pending_review",
+      "notes": "Фенек на песке. Крупные уши, лапы и тёмный кончик хвоста полностью видны. 941×1672."
     }
   },
   "blocked": {
