@@ -156,6 +156,12 @@
       "original_sha256": "bba4847add4e3b912fcd84d84d68593104defe27edc8262a8d7cfa2c67f623b3",
       "status": "generated_pending_review",
       "notes": "Курица целиком, отчётливо видны гребень, клюв, крыло, хвост и лапы. 941×1672."
+    },
+    "rooster": {
+      "original": "assets-v2/originals/rooster.png",
+      "original_sha256": "25263bfdf28db3c5e43ec0762eddde30e4b65ef31f0382f868aafbaa4212c757",
+      "status": "generated_pending_review",
+      "notes": "Взрослый петух в полный рост, крупный гребень и хвост целиком. Крайнее перо близко к левой границе. 941×1672."
     }
   },
   "blocked": {}
