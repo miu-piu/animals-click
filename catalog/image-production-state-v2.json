@@ -780,6 +780,12 @@
       "original_sha256": "36015e965a8961fb5bc0b13526b12b61af74a2269c2857d18f96300c0b102d00",
       "status": "generated_pending_review",
       "notes": "Дождевой червь целиком на почве, различимы кольца и поясок. 941×1672."
+    },
+    "snake": {
+      "original": "assets-v2/originals/snake.png",
+      "original_sha256": "5f7f690372c015d0546b5fd2165d1368210277bc39a00d2271612a1be5a9fc51",
+      "status": "generated_pending_review",
+      "notes": "Уж на камне у воды, видны жёлтое пятно, раздвоенный язык и весь хвост. Изгиб тела близко к левому краю. 941×1672."
     }
   },
   "blocked": {
