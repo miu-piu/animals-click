@@ -540,6 +540,12 @@
       "original_sha256": "b83decb6555946adb165a53282f56203d6d0f66370e07156fbbf0e1a125168a9",
       "status": "generated_pending_review",
       "notes": "Щука в профиль под водой. Вытянутая голова, плавники и хвост целиком в кадре. 941×1672."
+    },
+    "catfish": {
+      "original": "assets-v2/originals/catfish.png",
+      "original_sha256": "d4f0dd4f62b4fd9a59c0b0b554e62f9049294fe75be1135b40e0ac97e62cf2ea",
+      "status": "generated_pending_review",
+      "notes": "Европейский сом на мелководье. На третьем кадре оба длинных уса и хвост полностью видны. 941×1672."
     }
   },
   "blocked": {
