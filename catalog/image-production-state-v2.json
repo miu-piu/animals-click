@@ -234,6 +234,12 @@
       "original_sha256": "6187ac4fe96414dd6cc30690a08c42cd16bb5751d3f488ab8084dc9c574ac144",
       "status": "generated_pending_review",
       "notes": "Обыкновенный ёж целиком, хорошо различимы иглы, вытянутая мордочка и передние лапы. 941×1672."
+    },
+    "deer": {
+      "original": "assets-v2/originals/deer.png",
+      "original_sha256": "abab9e315e652119b78e96ca46addef485dab97e826f3021a196ec06de7426f9",
+      "status": "generated_pending_review",
+      "notes": "Взрослый благородный олень в полный рост, ветвистые рога полностью в кадре. 941×1672."
     }
   },
   "blocked": {}
