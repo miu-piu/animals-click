@@ -714,6 +714,12 @@
       "original_sha256": "fe90db1b8772b8ce21a89b139d4d7c96225daf0fc33e718e34a550f8ec7d32a3",
       "status": "generated_pending_review",
       "notes": "Махаон с раскрытыми крыльями. Видны оба усика, красные пятна и хвостики задних крыльев. 941×1672."
+    },
+    "bee": {
+      "original": "assets-v2/originals/bee.png",
+      "original_sha256": "d7ce23de5cb6a72cb39d86b4bda8e0ac5447e65f05281f430e26e9c0b0f262ea",
+      "status": "generated_pending_review",
+      "notes": "Медоносная пчела на цветке. Видны усики, прозрачные крылья и полосатое брюшко. 941×1672."
     }
   },
   "blocked": {
