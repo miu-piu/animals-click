@@ -42,6 +42,12 @@
       "original_sha256": "61ddce34561665f8cc9d17037ecf71c0e3b4dc2d07f7cf0a340256c463a162b5",
       "status": "generated_pending_review",
       "notes": "Хомяк целиком, видны щёки, уши и четыре лапки. 941×1672."
+    },
+    "guinea_pig": {
+      "original": "assets-v2/originals/guinea_pig.png",
+      "original_sha256": "f4451a986b0e7d40c57c6aed696a4f9275dd4b324bd799d360be037e34671bcf",
+      "status": "generated_pending_review",
+      "notes": "Взрослая морская свинка целиком, характерная мордочка и форма тела. 941×1672."
     }
   },
   "blocked": {}
