@@ -24,6 +24,12 @@
       "original_sha256": "a12df40e215f33b8011ef2a34db9da5cb14014391fc1dd74246dedeb2dd2ae7d",
       "status": "generated_pending_review",
       "notes": "Взрослый ирландский красный сеттер, все четыре лапы и хвост в кадре. 941×1672."
+    },
+    "puppy": {
+      "original": "assets-v2/originals/puppy.png",
+      "original_sha256": "e1d11ef0db0bc111852d9bca455ea593c8002f5f1e03f31c7a1555f92b584ee2",
+      "status": "generated_pending_review",
+      "notes": "Щенок ирландского красного сеттера целиком, различимы уши, лапы и хвост. 941×1672."
     }
   },
   "blocked": {}
