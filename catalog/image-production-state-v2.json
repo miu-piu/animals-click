@@ -390,6 +390,12 @@
       "original_sha256": "d3b5051edf047c6ad2c9eb2b8b1852b004abb9343d91ca8f3fe8bb243a1b4ca6",
       "status": "generated_pending_review",
       "notes": "Взрослая мартышка, на втором кадре длинный хвост виден до кончика, морда чёткая. 941×1672."
+    },
+    "gorilla": {
+      "original": "assets-v2/originals/gorilla.png",
+      "original_sha256": "35045365b5eed66ad48137d3642fd2a09ae45f41f3d47b1af3e00ea81eac8c2a",
+      "status": "generated_pending_review",
+      "notes": "Взрослая горилла целиком, видны длинные руки, мощные плечи и характерная опора на кисти. 941×1672."
     }
   },
   "blocked": {
