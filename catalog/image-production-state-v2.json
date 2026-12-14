@@ -402,6 +402,12 @@
       "original_sha256": "9d3fdfcc66a8e059f120a41df16429ce7aa1814894014e83ab22be532340ff0e",
       "status": "generated_pending_review",
       "notes": "Гепард целиком, хорошо различимы чёрные полосы от глаз, пятна на шерсти и длинный хвост. 941×1672."
+    },
+    "hyena": {
+      "original": "assets-v2/originals/hyena.png",
+      "original_sha256": "f32ae2942cc7c72b21e66b1c600a223b5b5fb8febfed4e6c684a2e042eb8fa2d",
+      "status": "generated_pending_review",
+      "notes": "Пятнистая гиена в полный рост. На втором кадре видны покатая спина, округлые уши и хвост. 941×1672."
     }
   },
   "blocked": {
