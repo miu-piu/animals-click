@@ -48,6 +48,12 @@
       "original_sha256": "f4451a986b0e7d40c57c6aed696a4f9275dd4b324bd799d360be037e34671bcf",
       "status": "generated_pending_review",
       "notes": "Взрослая морская свинка целиком, характерная мордочка и форма тела. 941×1672."
+    },
+    "pet_rat": {
+      "original": "assets-v2/originals/pet_rat.png",
+      "original_sha256": "c6785281d452ae3a6bd39e37f07b14b3af73eab56e5ea2d895f88765a07300d2",
+      "status": "generated_pending_review",
+      "notes": "Декоративная крыса целиком, видны вытянутая мордочка и длинный хвост. 940×1673."
     }
   },
   "blocked": {}
