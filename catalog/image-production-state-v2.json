@@ -120,6 +120,12 @@
       "original_sha256": "f26d2d29c5959ef92a459e5553c2323907e26bbed546669db99400662b5b1b62",
       "status": "generated_pending_review",
       "notes": "Поросёнок целиком, различимы уши, пятачок, копытца и хвост. 941×1672."
+    },
+    "goat": {
+      "original": "assets-v2/originals/goat.png",
+      "original_sha256": "0817e3d6476bfc2de28344243a187fb0193288ec2062762fbc742a82cea98abd",
+      "status": "generated_pending_review",
+      "notes": "Взрослая коза целиком, рога, бородка, вымя и копыта видны. 941×1672."
     }
   },
   "blocked": {}
