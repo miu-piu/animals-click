@@ -552,6 +552,12 @@
       "original_sha256": "6ce2551a11a65c0e0863a8c7aedc550fbca0aa12f91d28dce283112563d7940b",
       "status": "generated_pending_review",
       "notes": "Серебряный карась в профиль. Видны чешуя и плавники, голова и хвост близко к краям. 941×1672."
+    },
+    "dolphin": {
+      "original": "assets-v2/originals/dolphin.png",
+      "original_sha256": "03b8244e58085adf1dad6383ad42cee28c366f0b5d2174acef8b4145d03849fb",
+      "status": "generated_pending_review",
+      "notes": "Афалина в прыжке над водой. Видны оба грудных плавника, спинной плавник и хвост. 941×1672."
     }
   },
   "blocked": {
