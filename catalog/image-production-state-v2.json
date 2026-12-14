@@ -90,6 +90,12 @@
       "original_sha256": "3fb46012db82db2a2b2234bbd462d278aa16feae4698df5382b224e68838fc55",
       "status": "generated_pending_review",
       "notes": "Телёнок в полный рост, видны детские пропорции, трава частично закрывает копыта. 941×1672."
+    },
+    "horse": {
+      "original": "assets-v2/originals/horse.png",
+      "original_sha256": "a6d259e857de416c563d2cdf3633354a3a963a5751913820bd2f131a3dc64e06",
+      "status": "generated_pending_review",
+      "notes": "Взрослая лошадь целиком, различимы грива, хвост и все четыре копыта. 941×1672."
     }
   },
   "blocked": {}
