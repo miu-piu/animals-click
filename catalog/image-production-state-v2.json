@@ -570,6 +570,10 @@
     "crayfish": {
       "attempts": 3,
       "reason": "long_antenna_cropped_in_all_three_attempts"
+    },
+    "whale": {
+      "attempts": 3,
+      "reason": "breaching_with_tail_hidden_underwater"
     }
   }
 }
