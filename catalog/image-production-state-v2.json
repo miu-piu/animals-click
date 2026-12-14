@@ -308,5 +308,10 @@
       "notes": "Европейский крот, второй кадр. Видны вытянутый нос и широкие роющие лапы, задние скрыты землёй. 941×1672."
     }
   },
-  "blocked": {}
+  "blocked": {
+    "mouse": {
+      "attempts": 3,
+      "reason": "species_uncertain_dorsal_stripe_not_visible"
+    }
+  }
 }
