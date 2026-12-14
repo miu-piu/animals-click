@@ -360,6 +360,12 @@
       "original_sha256": "8d980b21d65eb5e010d4a6e6e417d6fa94b69f55cdcf87d6a13b5eea7f554ba7",
       "status": "generated_pending_review",
       "notes": "Африканский слон целиком, видны большие уши, хобот, бивни и хвост. Ухо близко к левой границе. 941×1672."
+    },
+    "giraffe": {
+      "original": "assets-v2/originals/giraffe.png",
+      "original_sha256": "1bc3b0c3d79c114aed7be09a57cef8f37ae2ee2be69f261be578d7f5cd5952f4",
+      "status": "generated_pending_review",
+      "notes": "Жираф в полный рост от рожек до копыт, хорошо различимы длинная шея и пятна. 941×1672."
     }
   },
   "blocked": {
