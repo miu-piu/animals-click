@@ -648,6 +648,12 @@
       "original_sha256": "cc42519fff5465c72dd28d467de3aa5d4ed5b2bc3183d55d69f311039f71c53d",
       "status": "generated_pending_review",
       "notes": "Беркут целиком на скале. Видны золотистый затылок, загнутый клюв и когти. 940×1672."
+    },
+    "stork": {
+      "original": "assets-v2/originals/stork.png",
+      "original_sha256": "2d61fda4236008fe52160d3abdb704302a91306fbdefc25bbcc8e67dca7c1a2a",
+      "status": "generated_pending_review",
+      "notes": "Белый аист в полный рост. Длинный клюв и ноги в кадре, пальцы частично в траве. 941×1672."
     }
   },
   "blocked": {
