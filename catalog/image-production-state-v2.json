@@ -796,6 +796,10 @@
     "peacock": {
       "attempts": 3,
       "reason": "train_cropped_in_all_three_attempts"
+    },
+    "fly": {
+      "attempts": 3,
+      "reason": "uncertain_leg_count_or_attachment"
     }
   }
 }
