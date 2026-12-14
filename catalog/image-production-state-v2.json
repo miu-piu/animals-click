@@ -468,6 +468,12 @@
       "original_sha256": "2a8c268c3a0f708f7e1cde43ccb8806f15c4a8bfdfcb6d235373c6b3ec54ca83",
       "status": "generated_pending_review",
       "notes": "Капибара на берегу. Хорошо видны морда, уши и все четыре лапы. 941×1672."
+    },
+    "sloth": {
+      "original": "assets-v2/originals/sloth.png",
+      "original_sha256": "12c565bc1174c243efbc333d3556ca144556da2c5fb1d81afd9e6e3b9cb9f7d9",
+      "status": "generated_pending_review",
+      "notes": "Трёхпалый ленивец на ветке, целиком. На обеих передних лапах отчётливо видны три когтя. 941×1672."
     }
   },
   "blocked": {
