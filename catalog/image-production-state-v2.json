@@ -690,6 +690,12 @@
       "original_sha256": "03b083d7288bba1bec5c369822d20f16eea363eec4b75c37da4ac7c3d5ffca64",
       "status": "generated_pending_review",
       "notes": "Большая синица на ветке. Видны белые щёки и чёрная полоса на жёлтой груди. 941×1672."
+    },
+    "swallow": {
+      "original": "assets-v2/originals/swallow.png",
+      "original_sha256": "8dc8518334653bcfeb1fa5f0ea6142f830ba22eec9a65009429d69172ff385de",
+      "status": "generated_pending_review",
+      "notes": "Деревенская ласточка целиком. Видны рыжее горло и удлинённые крайние перья хвоста. 941×1672."
     }
   },
   "blocked": {
