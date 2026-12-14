@@ -72,6 +72,12 @@
       "original_sha256": "27059c43b3fc3d2cc432443b22913c5d2cda06a177b1d296db3ef5527ff77694",
       "status": "generated_pending_review",
       "notes": "Сухопутная черепаха, панцирь и голова хорошо различимы. Передняя лапа близко к правому краю. 941×1672."
+    },
+    "cow": {
+      "original": "assets-v2/originals/cow.png",
+      "original_sha256": "e9da4a9945b3075c6d28489faf9cde9ead496cf8a5379644160171e4b3dd4c92",
+      "status": "generated_pending_review",
+      "notes": "Взрослая корова, видны рога, вымя, хвост и четыре ноги. Ухо близко к краю кадра. 941×1672."
     }
   },
   "blocked": {}
