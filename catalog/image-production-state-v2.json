@@ -102,6 +102,12 @@
       "original_sha256": "cf39132fa5b634d052b6b95fdbb91bb0d952c1ca1fec1d2e6b29d04dd2a20366",
       "status": "generated_pending_review",
       "notes": "Жеребёнок в полный рост, длинные ноги и короткая грива хорошо различимы. 941×1672."
+    },
+    "donkey": {
+      "original": "assets-v2/originals/donkey.png",
+      "original_sha256": "a89a4b062a2db6d9f426f34a604153d22a18f0bfcae73624b66cefd75175a4b1",
+      "status": "generated_pending_review",
+      "notes": "Взрослый осёл в полный рост, длинные уши и копыта полностью видны. 941×1672."
     }
   },
   "blocked": {}
