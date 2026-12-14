@@ -756,6 +756,12 @@
       "original_sha256": "e66420b853cfb414eb029449e6385e1752f5b00a6a84d9b751d6fb8e5a534350",
       "status": "generated_pending_review",
       "notes": "Виноградная улитка на мху. Спиральная раковина и две пары щупалец полностью видны. 941×1672."
+    },
+    "spider": {
+      "original": "assets-v2/originals/spider.png",
+      "original_sha256": "f90f03e0d8ab82af2a024b37e9202b5cd2779b548fc670046e79bb275f72e2b3",
+      "status": "generated_pending_review",
+      "notes": "Паук-крестовик целиком на паутине. Видны восемь ног и крест на брюшке. 941×1672."
     }
   },
   "blocked": {
