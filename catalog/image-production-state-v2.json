@@ -786,6 +786,12 @@
       "original_sha256": "5f7f690372c015d0546b5fd2165d1368210277bc39a00d2271612a1be5a9fc51",
       "status": "generated_pending_review",
       "notes": "Уж на камне у воды, видны жёлтое пятно, раздвоенный язык и весь хвост. Изгиб тела близко к левому краю. 941×1672."
+    },
+    "lizard": {
+      "original": "assets-v2/originals/lizard.png",
+      "original_sha256": "563ed3cf05905a2f34e6e482ccb1a27ef25dd55986fb081a55f2932c9918769d",
+      "status": "generated_pending_review",
+      "notes": "Прыткая ящерица целиком, хорошо видны пятнистые бока и хвост. Дальняя задняя лапа частично скрыта. 941×1672."
     }
   },
   "blocked": {
