@@ -480,6 +480,12 @@
       "original_sha256": "b14254a57ee834ff2b830e6a6b3ef2423cc158fcec2790a5ebddfc1cf1ff2fac",
       "status": "generated_pending_review",
       "notes": "Гигантский муравьед. Длинная морда, контрастная полоса и пышный хвост в кадре. 940×1672."
+    },
+    "armadillo": {
+      "original": "assets-v2/originals/armadillo.png",
+      "original_sha256": "d8d2a06c015959e931767987bb5b681bba7b873ea75f0cb8c3f57c7c61a2fc30",
+      "status": "generated_pending_review",
+      "notes": "Броненосец целиком, хорошо видны пояса панциря и кольчатый хвост. При проверке уточнить строение передних лап. 941×1672."
     }
   },
   "blocked": {
