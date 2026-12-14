@@ -18,6 +18,12 @@
       "original_sha256": "072cc26bb30bd98fe851409ce97551c9ff93b2ad651306bf80d02f7e3e355f98",
       "status": "generated_pending_review",
       "notes": "Котёнок целиком, хорошо видны детские пропорции и хвост. 941×1672."
+    },
+    "dog": {
+      "original": "assets-v2/originals/dog.png",
+      "original_sha256": "a12df40e215f33b8011ef2a34db9da5cb14014391fc1dd74246dedeb2dd2ae7d",
+      "status": "generated_pending_review",
+      "notes": "Взрослый ирландский красный сеттер, все четыре лапы и хвост в кадре. 941×1672."
     }
   },
   "blocked": {}
