@@ -534,6 +534,10 @@
     "mouse": {
       "attempts": 3,
       "reason": "species_uncertain_dorsal_stripe_not_visible"
+    },
+    "scorpion": {
+      "attempts": 3,
+      "reason": "watermark_then_uncertain_walking_leg_count"
     }
   }
 }
