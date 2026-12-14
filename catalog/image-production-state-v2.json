@@ -492,6 +492,12 @@
       "original_sha256": "4bae0e9690cd0a97b1c7c3683adf38b68d03693b1e253db9b1a6f27cb0771527",
       "status": "generated_pending_review",
       "notes": "Альпака в полный рост, светлая шерсть хорошо выделяется на зелёном фоне. 941×1672."
+    },
+    "polar_bear": {
+      "original": "assets-v2/originals/polar_bear.png",
+      "original_sha256": "254aa297626777424110c7c929cfcb5b3d0525ba696039b40834156c53d0e36d",
+      "status": "generated_pending_review",
+      "notes": "Белый медведь целиком на снегу. Силуэт различим на фоне воды и неба. 941×1672."
     }
   },
   "blocked": {
