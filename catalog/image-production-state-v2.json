@@ -342,6 +342,12 @@
       "original_sha256": "0addad623aed741bb7d927bb3f513754222131d57046377f76a7bc69fac2292d",
       "status": "generated_pending_review",
       "notes": "Взрослый домашний як, рога и четыре копыта в кадре, хорошо видна длинная шерсть. 941×1672."
+    },
+    "lion": {
+      "original": "assets-v2/originals/lion.png",
+      "original_sha256": "a1e96f2178d5068874203590ffc82bed0253ea24f37e5eeeadb8c481e2286780",
+      "status": "generated_pending_review",
+      "notes": "Взрослый лев целиком, отчётливо видны грива, лапы и кисточка на хвосте. 941×1672."
     }
   },
   "blocked": {
