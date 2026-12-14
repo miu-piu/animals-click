@@ -300,6 +300,12 @@
       "original_sha256": "dc97b484b48569675091c208c2b34cbca19842a304cb62f388ea56b8d29365c7",
       "status": "generated_pending_review",
       "notes": "Сибирский бурундук, второй кадр. Полосы на спине различимы, весь хвост в кадре. 941×1672."
+    },
+    "mole": {
+      "original": "assets-v2/originals/mole.png",
+      "original_sha256": "7888afb1733ee6641205f11ac90eac99c0dfb34df432e98f3ba434cd3b82a282",
+      "status": "generated_pending_review",
+      "notes": "Европейский крот, второй кадр. Видны вытянутый нос и широкие роющие лапы, задние скрыты землёй. 941×1672."
     }
   },
   "blocked": {}
