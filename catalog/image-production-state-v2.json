@@ -132,6 +132,12 @@
       "original_sha256": "338310bf101d56737e25f9fd703425f1dc3ba5dc32a7632e5f6292de0b32384c",
       "status": "generated_pending_review",
       "notes": "Козлёнок в полный рост, хорошо видны маленькие рожки и короткий хвост. 941×1672."
+    },
+    "sheep": {
+      "original": "assets-v2/originals/sheep.png",
+      "original_sha256": "0aabe594a03e72ce2434101a15d861ffbd58ce2a4902accc88afc88a4225e95c",
+      "status": "generated_pending_review",
+      "notes": "Взрослая овца целиком, хорошо видна густая волнистая шерсть и все четыре ноги. 941×1672."
     }
   },
   "blocked": {}
