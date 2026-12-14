@@ -312,6 +312,12 @@
       "original_sha256": "13c6df87d158e6e399c50c8abd0e0fbb544b178c643c59e150356c846dadddb8",
       "status": "generated_pending_review",
       "notes": "Взрослый амурский тигр целиком, видны полосы, лапы и хвост. Второй кадр без значка. 941×1672."
+    },
+    "amur_leopard": {
+      "original": "assets-v2/originals/amur_leopard.png",
+      "original_sha256": "633f241e2106c4d15be1c663a59ae245ea68707dcc374c1faffb6f90a3d3859f",
+      "status": "generated_pending_review",
+      "notes": "Взрослый леопард в полный рост, пятна на шерсти различимы, хвост и лапы в кадре. 941×1672."
     }
   },
   "blocked": {
