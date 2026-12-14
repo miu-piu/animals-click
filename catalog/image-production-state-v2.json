@@ -348,6 +348,12 @@
       "original_sha256": "a1e96f2178d5068874203590ffc82bed0253ea24f37e5eeeadb8c481e2286780",
       "status": "generated_pending_review",
       "notes": "Взрослый лев целиком, отчётливо видны грива, лапы и кисточка на хвосте. 941×1672."
+    },
+    "lioness": {
+      "original": "assets-v2/originals/lioness.png",
+      "original_sha256": "5f8ff42c2ab21eaecd1a928d7aaa0e4aafe28c24e17bc45c58dc7743cf22c0d5",
+      "status": "generated_pending_review",
+      "notes": "Взрослая львица целиком, все четыре лапы и кисточка хвоста в кадре. 941×1672."
     }
   },
   "blocked": {
