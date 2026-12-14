@@ -30,6 +30,12 @@
       "original_sha256": "e1d11ef0db0bc111852d9bca455ea593c8002f5f1e03f31c7a1555f92b584ee2",
       "status": "generated_pending_review",
       "notes": "Щенок ирландского красного сеттера целиком, различимы уши, лапы и хвост. 941×1672."
+    },
+    "rabbit": {
+      "original": "assets-v2/originals/rabbit.png",
+      "original_sha256": "8bd9129dc9a69261768500813e6e657dfa3bbe9b03bc2ae464db84d2498e273a",
+      "status": "generated_pending_review",
+      "notes": "Взрослый домашний кролик, длинные уши и лапы в кадре, силуэт читается. 941×1672."
     }
   },
   "blocked": {}
