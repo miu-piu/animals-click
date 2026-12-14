@@ -216,6 +216,12 @@
       "original_sha256": "c437073935ba3e63bdf83f3a2b96595103e181a9eef82b1ad4db637c1b4a38b3",
       "status": "generated_pending_review",
       "notes": "Взрослый бурый медведь целиком, хорошо видны округлые уши, массивные лапы и когти. 941×1672."
+    },
+    "hare": {
+      "original": "assets-v2/originals/hare.png",
+      "original_sha256": "8e239d0b67bf23534d65649a3b259fd7f772d721987dee9553c9df95b949dcfc",
+      "status": "generated_pending_review",
+      "notes": "Заяц-русак целиком, длинные уши с тёмными концами и задние лапы хорошо различимы. 941×1672."
     }
   },
   "blocked": {}
