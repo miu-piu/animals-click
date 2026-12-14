@@ -6,6 +6,13 @@
   "skipped_ids": [
     "ari"
   ],
-  "completed": {},
+  "completed": {
+    "cat": {
+      "original": "assets-v2/originals/cat.png",
+      "original_sha256": "7b06d8295a9f4e5ba8b9318ebee2c0cdcb861872724db237d2e936e3f8eb5e3b",
+      "status": "generated_pending_review",
+      "notes": "Взрослая кошка целиком, видны уши, лапы и хвост. 941×1672."
+    }
+  },
   "blocked": {}
 }
