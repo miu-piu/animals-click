@@ -126,6 +126,12 @@
       "original_sha256": "0817e3d6476bfc2de28344243a187fb0193288ec2062762fbc742a82cea98abd",
       "status": "generated_pending_review",
       "notes": "Взрослая коза целиком, рога, бородка, вымя и копыта видны. 941×1672."
+    },
+    "goat_kid": {
+      "original": "assets-v2/originals/goat_kid.png",
+      "original_sha256": "338310bf101d56737e25f9fd703425f1dc3ba5dc32a7632e5f6292de0b32384c",
+      "status": "generated_pending_review",
+      "notes": "Козлёнок в полный рост, хорошо видны маленькие рожки и короткий хвост. 941×1672."
     }
   },
   "blocked": {}
