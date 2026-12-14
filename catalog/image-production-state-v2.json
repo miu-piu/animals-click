@@ -560,6 +560,10 @@
     "crocodile": {
       "attempts": 3,
       "reason": "tail_obscured_or_cropped_and_uncertain_hind_foot_anatomy"
+    },
+    "crayfish": {
+      "attempts": 3,
+      "reason": "long_antenna_cropped_in_all_three_attempts"
     }
   }
 }
