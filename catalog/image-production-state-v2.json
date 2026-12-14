@@ -594,6 +594,12 @@
       "original_sha256": "8a48cbc6ae93182d8f60312862d1136845b93e046c0d471a741c28e7dea6d6ec",
       "status": "generated_pending_review",
       "notes": "Морская звезда на мокром песке. Все пять лучей видны целиком. 941×1672."
+    },
+    "seahorse": {
+      "original": "assets-v2/originals/seahorse.png",
+      "original_sha256": "e7f4e79810e023f8c1adcdba39e6673b4001c6888cecddebe41e9cb8c382db10",
+      "status": "generated_pending_review",
+      "notes": "Морской конёк в профиль. Видны трубчатое рыло, спинной плавник и хвост, обвивающий водоросль. 941×1672."
     }
   },
   "blocked": {
