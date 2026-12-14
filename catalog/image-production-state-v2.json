@@ -606,6 +606,12 @@
       "original_sha256": "0bfe8370ddec08f8921b6e3109db9bc324670b7a5cd84f91a3367a8e8a07c1f5",
       "status": "generated_pending_review",
       "notes": "Зелёная морская черепаха в воде. Видны голова, весь панцирь и четыре ласта. 941×1672."
+    },
+    "clownfish": {
+      "original": "assets-v2/originals/clownfish.png",
+      "original_sha256": "f8442da5408e41403211220a34e4ea347047d13edfbf0eb3877d90d3432bb61e",
+      "status": "generated_pending_review",
+      "notes": "Рыба-клоун в профиль. Видны три белые полосы, плавники и хвост. 941×1672."
     }
   },
   "blocked": {
