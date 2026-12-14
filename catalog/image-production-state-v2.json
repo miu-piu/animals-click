@@ -438,6 +438,12 @@
       "original_sha256": "603bc5f44d4c649b4350ca530958a2956ea8162fed6ff99d391a98f7f0f92d9a",
       "status": "generated_pending_review",
       "notes": "Рыжий кенгуру в полный рост. Уши, лапы и хвост в кадре, хвост близко к левому краю. 941×1672."
+    },
+    "koala": {
+      "original": "assets-v2/originals/koala.png",
+      "original_sha256": "d8df88f73209e0a6e80e618ae2c89716cccd9ddc4e4dd637fd2003c4b2081281",
+      "status": "generated_pending_review",
+      "notes": "Взрослая коала на ветке. Видны пушистые уши, широкий нос и когти. 941×1672."
     }
   },
   "blocked": {
