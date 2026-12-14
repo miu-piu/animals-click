@@ -726,6 +726,12 @@
       "original_sha256": "7c1166156f27d773997f60c4d152fe3f05e5e99ac94858802f08edf49c93ef24",
       "status": "generated_pending_review",
       "notes": "Лесной муравей сбоку на коре. Видны оба усика и три ближние ноги, дальние частично перекрыты. 941×1672."
+    },
+    "ladybird": {
+      "original": "assets-v2/originals/ladybird.png",
+      "original_sha256": "41aaec59cc81f1569c91fd6e54c0a5ba94a020e68296dd5a2835e7c5e16f748c",
+      "status": "generated_pending_review",
+      "notes": "Семиточечная божья коровка на листе. Три пятна на ближнем надкрылье и общее пятно у основания, дальнее надкрылье видно частично. 941×1672."
     }
   },
   "blocked": {
