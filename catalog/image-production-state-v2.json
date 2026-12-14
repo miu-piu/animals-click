@@ -138,6 +138,12 @@
       "original_sha256": "0aabe594a03e72ce2434101a15d861ffbd58ce2a4902accc88afc88a4225e95c",
       "status": "generated_pending_review",
       "notes": "Взрослая овца целиком, хорошо видна густая волнистая шерсть и все четыре ноги. 941×1672."
+    },
+    "ram": {
+      "original": "assets-v2/originals/ram.png",
+      "original_sha256": "f57b6c5764493831bcf1c46b50ad9eb4eb928235e693a277ac2c6c03da435e49",
+      "status": "generated_pending_review",
+      "notes": "Взрослый баран целиком, отчётливо видны оба закрученных рога и копыта. 940×1672."
     }
   },
   "blocked": {}
