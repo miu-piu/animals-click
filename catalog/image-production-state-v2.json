@@ -720,6 +720,12 @@
       "original_sha256": "d7ce23de5cb6a72cb39d86b4bda8e0ac5447e65f05281f430e26e9c0b0f262ea",
       "status": "generated_pending_review",
       "notes": "Медоносная пчела на цветке. Видны усики, прозрачные крылья и полосатое брюшко. 941×1672."
+    },
+    "ant": {
+      "original": "assets-v2/originals/ant.png",
+      "original_sha256": "7c1166156f27d773997f60c4d152fe3f05e5e99ac94858802f08edf49c93ef24",
+      "status": "generated_pending_review",
+      "notes": "Лесной муравей сбоку на коре. Видны оба усика и три ближние ноги, дальние частично перекрыты. 941×1672."
     }
   },
   "blocked": {
