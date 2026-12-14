@@ -378,6 +378,12 @@
       "original_sha256": "a424e306ca95b99297c83111c2e1df5df53090fb5b907d7d2f3eaa40ad71654a",
       "status": "generated_pending_review",
       "notes": "Белый носорог целиком, два рога и четыре ноги в кадре. Третий кадр, при приёмке проверить форму губы. 941×1672."
+    },
+    "hippopotamus": {
+      "original": "assets-v2/originals/hippopotamus.png",
+      "original_sha256": "4ac7faa21461bb66858c5b95728005c564903f2c7143938073762b44cc70b05b",
+      "status": "generated_pending_review",
+      "notes": "Взрослый гиппопотам целиком, различимы широкая морда, маленькие уши и четыре ноги. 941×1672."
     }
   },
   "blocked": {
