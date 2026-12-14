@@ -372,6 +372,12 @@
       "original_sha256": "d1a64109ad6a382ca39a421d291a49325b8bb965570661c5891de6c799a3fb7d",
       "status": "generated_pending_review",
       "notes": "Равнинная зебра в полный рост, отчётливые полосы, короткая грива, хвост и копыта в кадре. 941×1672."
+    },
+    "rhinoceros": {
+      "original": "assets-v2/originals/rhinoceros.png",
+      "original_sha256": "a424e306ca95b99297c83111c2e1df5df53090fb5b907d7d2f3eaa40ad71654a",
+      "status": "generated_pending_review",
+      "notes": "Белый носорог целиком, два рога и четыре ноги в кадре. Третий кадр, при приёмке проверить форму губы. 941×1672."
     }
   },
   "blocked": {
