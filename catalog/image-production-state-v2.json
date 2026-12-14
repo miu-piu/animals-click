@@ -750,6 +750,12 @@
       "original_sha256": "eb845b5170f05206e5491e0bc0bf8f991a981884080df8c6e31c4cb16a26ab2c",
       "status": "generated_pending_review",
       "notes": "Зелёный кузнечик в профиль. Длинные усики и задние ноги в кадре. 941×1672."
+    },
+    "snail": {
+      "original": "assets-v2/originals/snail.png",
+      "original_sha256": "e66420b853cfb414eb029449e6385e1752f5b00a6a84d9b751d6fb8e5a534350",
+      "status": "generated_pending_review",
+      "notes": "Виноградная улитка на мху. Спиральная раковина и две пары щупалец полностью видны. 941×1672."
     }
   },
   "blocked": {
