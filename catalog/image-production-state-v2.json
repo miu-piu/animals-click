@@ -602,6 +602,10 @@
     "shark": {
       "attempts": 3,
       "reason": "incorrect_or_indistinct_gill_slit_count"
+    },
+    "octopus": {
+      "attempts": 3,
+      "reason": "arm_count_uncertain_or_arm_cropped"
     }
   }
 }
