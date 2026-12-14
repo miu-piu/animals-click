@@ -336,6 +336,12 @@
       "original_sha256": "047bf5b8ff97f796dc51da70846f8bda10db953bd17d1631f546420791b8e948",
       "status": "generated_pending_review",
       "notes": "Малая панда, второй кадр без значка. Хорошо видны морда и полосатый хвост, дальняя задняя лапа за ближней. 941×1672."
+    },
+    "yak": {
+      "original": "assets-v2/originals/yak.png",
+      "original_sha256": "0addad623aed741bb7d927bb3f513754222131d57046377f76a7bc69fac2292d",
+      "status": "generated_pending_review",
+      "notes": "Взрослый домашний як, рога и четыре копыта в кадре, хорошо видна длинная шерсть. 941×1672."
     }
   },
   "blocked": {
