@@ -174,6 +174,12 @@
       "original_sha256": "70a3d169df468b5e876e85354559c22eb815dafd483d3a57ce36a265db1bd5ee",
       "status": "generated_pending_review",
       "notes": "Взрослая домашняя утка целиком, отчётливо видны плоский клюв и перепончатые лапы. 941×1672."
+    },
+    "duckling": {
+      "original": "assets-v2/originals/duckling.png",
+      "original_sha256": "6b2a6615a71d0f1bdab1be6fe3339c5624930be0fe53b5775bed1a4320135c03",
+      "status": "generated_pending_review",
+      "notes": "Утёнок целиком, хорошо видны пух, широкий клюв и перепонки на лапках. 941×1672."
     }
   },
   "blocked": {}
