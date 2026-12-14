@@ -60,6 +60,12 @@
       "original_sha256": "92b3c5b2ff45978aa1874672f3d5f06e83edfff3fde75f2dce5814e9caa1b438",
       "status": "generated_pending_review",
       "notes": "Волнистый попугайчик целиком, видны рисунок оперения, клюв, лапки и кончик хвоста. 941×1672."
+    },
+    "goldfish": {
+      "original": "assets-v2/originals/goldfish.png",
+      "original_sha256": "1806d0cf1a7460900b036e6cbe8362ce49edf1f3320581cca432959fa236ebb8",
+      "status": "generated_pending_review",
+      "notes": "Золотая рыбка целиком, плавники различимы. Кончик хвоста близко к правому краю. 941×1672."
     }
   },
   "blocked": {}
