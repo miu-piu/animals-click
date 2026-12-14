@@ -114,6 +114,12 @@
       "original_sha256": "c704388b977d734664d2490d5670c67c2b04cbfa06074b866decb1fdf26538a9",
       "status": "generated_pending_review",
       "notes": "Взрослая домашняя свинья целиком, хорошо видны пятачок, уши и завиток хвоста. 941×1672."
+    },
+    "piglet": {
+      "original": "assets-v2/originals/piglet.png",
+      "original_sha256": "f26d2d29c5959ef92a459e5553c2323907e26bbed546669db99400662b5b1b62",
+      "status": "generated_pending_review",
+      "notes": "Поросёнок целиком, различимы уши, пятачок, копытца и хвост. 941×1672."
     }
   },
   "blocked": {}
