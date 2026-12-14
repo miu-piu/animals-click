@@ -330,6 +330,12 @@
       "original_sha256": "b8f2db2f14b18f33fba962b17ed2acd7e7abeb4612319a83d4beb27e73ab684a",
       "status": "generated_pending_review",
       "notes": "Взрослая большая панда целиком, различимы округлые уши, пятна вокруг глаз и четыре лапы. 941×1672."
+    },
+    "red_panda": {
+      "original": "assets-v2/originals/red_panda.png",
+      "original_sha256": "047bf5b8ff97f796dc51da70846f8bda10db953bd17d1631f546420791b8e948",
+      "status": "generated_pending_review",
+      "notes": "Малая панда, второй кадр без значка. Хорошо видны морда и полосатый хвост, дальняя задняя лапа за ближней. 941×1672."
     }
   },
   "blocked": {
