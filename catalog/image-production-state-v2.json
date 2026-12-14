@@ -36,6 +36,12 @@
       "original_sha256": "8bd9129dc9a69261768500813e6e657dfa3bbe9b03bc2ae464db84d2498e273a",
       "status": "generated_pending_review",
       "notes": "Взрослый домашний кролик, длинные уши и лапы в кадре, силуэт читается. 941×1672."
+    },
+    "hamster": {
+      "original": "assets-v2/originals/hamster.png",
+      "original_sha256": "61ddce34561665f8cc9d17037ecf71c0e3b4dc2d07f7cf0a340256c463a162b5",
+      "status": "generated_pending_review",
+      "notes": "Хомяк целиком, видны щёки, уши и четыре лапки. 941×1672."
     }
   },
   "blocked": {}
