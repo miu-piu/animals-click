@@ -240,6 +240,12 @@
       "original_sha256": "abab9e315e652119b78e96ca46addef485dab97e826f3021a196ec06de7426f9",
       "status": "generated_pending_review",
       "notes": "Взрослый благородный олень в полный рост, ветвистые рога полностью в кадре. 941×1672."
+    },
+    "fawn": {
+      "original": "assets-v2/originals/fawn.png",
+      "original_sha256": "e188f9ff13e1e3377c89fe4d06dabb694bf339d95c3979fd971dd610fd24a9a5",
+      "status": "generated_pending_review",
+      "notes": "Оленёнок целиком, видны пятнистый окрас, большие уши и тонкие ноги. 941×1672."
     }
   },
   "blocked": {}
