@@ -210,6 +210,12 @@
       "original_sha256": "20a6c5e9c241d4817223447929cccab4ac53b15230bba6b2bb4bf7ab2a3089e4",
       "status": "generated_pending_review",
       "notes": "Взрослый серый волк целиком. Второй кадр, оба глаза чёткие, все лапы видны. 941×1672."
+    },
+    "brown_bear": {
+      "original": "assets-v2/originals/brown_bear.png",
+      "original_sha256": "c437073935ba3e63bdf83f3a2b96595103e181a9eef82b1ad4db637c1b4a38b3",
+      "status": "generated_pending_review",
+      "notes": "Взрослый бурый медведь целиком, хорошо видны округлые уши, массивные лапы и когти. 941×1672."
     }
   },
   "blocked": {}
