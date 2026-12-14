@@ -672,6 +672,12 @@
       "original_sha256": "904a2929577b630b70c4ff837311d7e2b3b1bcc28fc2371bc40e26472c0c0861",
       "status": "generated_pending_review",
       "notes": "Розовый фламинго на мелководье. Оба длинных цевочных отдела видны до воды, стопы под водой. 941×1672."
+    },
+    "hummingbird": {
+      "original": "assets-v2/originals/hummingbird.png",
+      "original_sha256": "dc27212fac29cf8ef71b4a739ab7431ec0ac2dba9f6ba7d537992cd61136a3ea",
+      "status": "generated_pending_review",
+      "notes": "Колибри в полёте у цветка. Оба крыла, тонкий клюв и хвост в кадре. 941×1672."
     }
   },
   "blocked": {
