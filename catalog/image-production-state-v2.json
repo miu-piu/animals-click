@@ -444,6 +444,12 @@
       "original_sha256": "d8df88f73209e0a6e80e618ae2c89716cccd9ddc4e4dd637fd2003c4b2081281",
       "status": "generated_pending_review",
       "notes": "Взрослая коала на ветке. Видны пушистые уши, широкий нос и когти. 941×1672."
+    },
+    "wombat": {
+      "original": "assets-v2/originals/wombat.png",
+      "original_sha256": "7bbefd9c2dccd677434031b2da0bcf2ff2d4ef2a2296cc59eb51d972093a7ac3",
+      "status": "generated_pending_review",
+      "notes": "Взрослый вомбат целиком. Хорошо видны массивный корпус и короткие лапы. 941×1672."
     }
   },
   "blocked": {
