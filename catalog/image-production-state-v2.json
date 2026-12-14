@@ -696,6 +696,12 @@
       "original_sha256": "8dc8518334653bcfeb1fa5f0ea6142f830ba22eec9a65009429d69172ff385de",
       "status": "generated_pending_review",
       "notes": "Деревенская ласточка целиком. Видны рыжее горло и удлинённые крайние перья хвоста. 941×1672."
+    },
+    "seagull": {
+      "original": "assets-v2/originals/seagull.png",
+      "original_sha256": "75b48938cdf47c1307234e772ebfd2ec9985cded35bbfe4bbe3976eb02967bbb",
+      "status": "generated_pending_review",
+      "notes": "Серебристая чайка в профиль. Видны розовые лапы, серые крылья и красное пятно на клюве. 941×1672."
     }
   },
   "blocked": {
