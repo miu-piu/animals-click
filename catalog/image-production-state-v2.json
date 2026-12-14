@@ -264,6 +264,12 @@
       "original_sha256": "73b8df7458e0e6e8bb97fe5c5ff0ffd9e5c90b6aee51069b228f95b4d69eddeb",
       "status": "generated_pending_review",
       "notes": "Евразийская рысь целиком, видны кисточки на ушах, широкие лапы и короткий хвост. 941×1672."
+    },
+    "raccoon": {
+      "original": "assets-v2/originals/raccoon.png",
+      "original_sha256": "55783a8558545a542c112118c6d11c217de7b5610a007b5445ce0fb573b7762e",
+      "status": "generated_pending_review",
+      "notes": "Енот-полоскун целиком, видны тёмная маска, пальцы на лапах и полосатый хвост. 941×1672."
     }
   },
   "blocked": {}
