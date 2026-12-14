@@ -642,6 +642,12 @@
       "original_sha256": "f18c56577c795bf29f2499c1e5fe44b074c7ef47d16773a8440614c5cbaac0b9",
       "status": "generated_pending_review",
       "notes": "Неясыть на ветке. Видны округлый лицевой диск, тёмные глаза, когти и конец хвоста. 941×1672."
+    },
+    "eagle": {
+      "original": "assets-v2/originals/eagle.png",
+      "original_sha256": "cc42519fff5465c72dd28d467de3aa5d4ed5b2bc3183d55d69f311039f71c53d",
+      "status": "generated_pending_review",
+      "notes": "Беркут целиком на скале. Видны золотистый затылок, загнутый клюв и когти. 940×1672."
     }
   },
   "blocked": {
