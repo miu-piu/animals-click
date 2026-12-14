@@ -408,6 +408,12 @@
       "original_sha256": "f32ae2942cc7c72b21e66b1c600a223b5b5fb8febfed4e6c684a2e042eb8fa2d",
       "status": "generated_pending_review",
       "notes": "Пятнистая гиена в полный рост. На втором кадре видны покатая спина, округлые уши и хвост. 941×1672."
+    },
+    "ostrich": {
+      "original": "assets-v2/originals/ostrich.png",
+      "original_sha256": "69b2ac6ed67f602d49e27ce54d44545724f800fb729e89836b342cb3557165f7",
+      "status": "generated_pending_review",
+      "notes": "Взрослый африканский страус целиком, видны длинная шея и обе ноги. 941×1672."
     }
   },
   "blocked": {
