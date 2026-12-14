@@ -432,6 +432,12 @@
       "original_sha256": "aff14912c4d28e36ba919b3af33fe7a20713b521b3e1ae1b2b3c73e0506a8ed5",
       "status": "generated_pending_review",
       "notes": "Африканский дикобраз, третья попытка. Силуэт и все лапы видны, одна нижняя игла касается левой границы. 941×1672."
+    },
+    "kangaroo": {
+      "original": "assets-v2/originals/kangaroo.png",
+      "original_sha256": "603bc5f44d4c649b4350ca530958a2956ea8162fed6ff99d391a98f7f0f92d9a",
+      "status": "generated_pending_review",
+      "notes": "Рыжий кенгуру в полный рост. Уши, лапы и хвост в кадре, хвост близко к левому краю. 941×1672."
     }
   },
   "blocked": {
