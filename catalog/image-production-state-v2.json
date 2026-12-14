@@ -528,6 +528,12 @@
       "original_sha256": "b9013db425343cbfba91046fed278eadad830f1a36feb3826cecbb39a9533f78",
       "status": "generated_pending_review",
       "notes": "Тушканчик целиком. Хорошо видны удлинённые задние лапы и контрастная кисточка на хвосте. 941×1672."
+    },
+    "frog": {
+      "original": "assets-v2/originals/frog.png",
+      "original_sha256": "503f19a56a85ec7d95a638b183072e13ffc46e0d83b829602a9dad8ade7e515b",
+      "status": "generated_pending_review",
+      "notes": "Зелёная лягушка целиком у воды. Видны пятнистая кожа, глаза и сложенные задние конечности сбоку. 941×1672."
     }
   },
   "blocked": {
