@@ -558,6 +558,12 @@
       "original_sha256": "03b8244e58085adf1dad6383ad42cee28c366f0b5d2174acef8b4145d03849fb",
       "status": "generated_pending_review",
       "notes": "Афалина в прыжке над водой. Видны оба грудных плавника, спинной плавник и хвост. 941×1672."
+    },
+    "ray": {
+      "original": "assets-v2/originals/ray.png",
+      "original_sha256": "cefccbf39a7b13f78984a2d57a2e933bd960508664679f5cb7b6cbb3eda9d4eb",
+      "status": "generated_pending_review",
+      "notes": "Скат-хвостокол на песчаном дне. Диск и длинный тонкий хвост полностью в кадре. 941×1672."
     }
   },
   "blocked": {
