@@ -666,6 +666,12 @@
       "original_sha256": "d3f4b692552dd4876d1cf70014edfcb082ee50e6e81055ee1b76d64f8047df83",
       "status": "generated_pending_review",
       "notes": "Обыкновенная кукушка на ветке. Хорошо видны поперечные полосы на брюшке и длинный хвост. 941×1672."
+    },
+    "flamingo": {
+      "original": "assets-v2/originals/flamingo.png",
+      "original_sha256": "904a2929577b630b70c4ff837311d7e2b3b1bcc28fc2371bc40e26472c0c0861",
+      "status": "generated_pending_review",
+      "notes": "Розовый фламинго на мелководье. Оба длинных цевочных отдела видны до воды, стопы под водой. 941×1672."
     }
   },
   "blocked": {
