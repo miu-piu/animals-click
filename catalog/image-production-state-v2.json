@@ -630,6 +630,12 @@
       "original_sha256": "4362de460bd773f238850d4d1fa5d3048555d8437b5d24961d38d4bbf93e4e86",
       "status": "generated_pending_review",
       "notes": "Серая ворона у воды, целиком. Хорошо видна граница чёрного и серого оперения. 941×1672."
+    },
+    "magpie": {
+      "original": "assets-v2/originals/magpie.png",
+      "original_sha256": "b29a1ac4676735bd34aba99389c57421ed9766dab861de5aa6c1b5a4d86a1885",
+      "status": "generated_pending_review",
+      "notes": "Сорока на ветке. Видны белые бока, переливы на крыле и весь длинный хвост. 941×1672."
     }
   },
   "blocked": {
