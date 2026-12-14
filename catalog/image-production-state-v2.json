@@ -801,10 +801,6 @@
     }
   },
   "blocked": {
-    "scorpion": {
-      "attempts": 3,
-      "reason": "watermark_then_uncertain_walking_leg_count"
-    },
     "crocodile": {
       "attempts": 3,
       "reason": "tail_obscured_or_cropped_and_uncertain_hind_foot_anatomy"
@@ -836,6 +832,10 @@
     "mouse": {
       "attempts": 4,
       "reason": "dorsal_stripe_unclear_tail_tip_obscured"
+    },
+    "scorpion": {
+      "attempts": 4,
+      "reason": "four_pairs_of_walking_legs_not_distinguishable"
     }
   }
 }
