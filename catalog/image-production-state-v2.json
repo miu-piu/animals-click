@@ -282,6 +282,12 @@
       "original_sha256": "ed209cfdc8bef7913dd952ee654317afb2d39d698326f94402cb2e7294cb5cd7",
       "status": "generated_pending_review",
       "notes": "Речной бобр целиком, хорошо видны передние лапы на ветке и плоский хвост у левого края. 941×1672."
+    },
+    "otter": {
+      "original": "assets-v2/originals/otter.png",
+      "original_sha256": "e704244a3b4d145e3e1d32f7a7b7d8ea6540a691bbeb05d223ba72894dc381f1",
+      "status": "generated_pending_review",
+      "notes": "Речная выдра целиком, видны усы и сужающийся хвост. Второй кадр без постороннего значка. 941×1672."
     }
   },
   "blocked": {}
