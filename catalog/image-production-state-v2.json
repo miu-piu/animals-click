@@ -162,6 +162,12 @@
       "original_sha256": "25263bfdf28db3c5e43ec0762eddde30e4b65ef31f0382f868aafbaa4212c757",
       "status": "generated_pending_review",
       "notes": "Взрослый петух в полный рост, крупный гребень и хвост целиком. Крайнее перо близко к левой границе. 941×1672."
+    },
+    "chick": {
+      "original": "assets-v2/originals/chick.png",
+      "original_sha256": "8f09fe7c3cf142e073d1977dfebe90075f7b1d38f1b86f44a9f81744d8f0809a",
+      "status": "generated_pending_review",
+      "notes": "Цыплёнок целиком, хорошо различимы пух, клюв и обе лапки. 941×1672."
     }
   },
   "blocked": {}
