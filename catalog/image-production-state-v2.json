@@ -474,6 +474,12 @@
       "original_sha256": "12c565bc1174c243efbc333d3556ca144556da2c5fb1d81afd9e6e3b9cb9f7d9",
       "status": "generated_pending_review",
       "notes": "Трёхпалый ленивец на ветке, целиком. На обеих передних лапах отчётливо видны три когтя. 941×1672."
+    },
+    "anteater": {
+      "original": "assets-v2/originals/anteater.png",
+      "original_sha256": "b14254a57ee834ff2b830e6a6b3ef2423cc158fcec2790a5ebddfc1cf1ff2fac",
+      "status": "generated_pending_review",
+      "notes": "Гигантский муравьед. Длинная морда, контрастная полоса и пышный хвост в кадре. 940×1672."
     }
   },
   "blocked": {
