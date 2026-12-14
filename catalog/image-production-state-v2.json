@@ -462,6 +462,12 @@
       "original_sha256": "f6e18ffbd4f1652b7d3694e845a6c77bdf12d322831e4ec700d13fa0ae77ebc8",
       "status": "generated_pending_review",
       "notes": "Взрослый эму в полный рост. Видны длинные ноги и характерное рыхлое оперение. 941×1672."
+    },
+    "capybara": {
+      "original": "assets-v2/originals/capybara.png",
+      "original_sha256": "2a8c268c3a0f708f7e1cde43ccb8806f15c4a8bfdfcb6d235373c6b3ec54ca83",
+      "status": "generated_pending_review",
+      "notes": "Капибара на берегу. Хорошо видны морда, уши и все четыре лапы. 941×1672."
     }
   },
   "blocked": {
