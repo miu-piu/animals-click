@@ -456,6 +456,12 @@
       "original_sha256": "11ded32e7d327150015f8d1884eceb8c0900896f784a62e3b7eb43a7cf10e802",
       "status": "generated_pending_review",
       "notes": "Утконос у воды, третья попытка. Клюв и плоский хвост целиком, на ближних лапах различимы перепонки. 941×1672."
+    },
+    "emu": {
+      "original": "assets-v2/originals/emu.png",
+      "original_sha256": "f6e18ffbd4f1652b7d3694e845a6c77bdf12d322831e4ec700d13fa0ae77ebc8",
+      "status": "generated_pending_review",
+      "notes": "Взрослый эму в полный рост. Видны длинные ноги и характерное рыхлое оперение. 941×1672."
     }
   },
   "blocked": {
