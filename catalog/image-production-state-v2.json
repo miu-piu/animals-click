@@ -294,6 +294,12 @@
       "original_sha256": "46905548620597959870d9dbe594bffe3582a12860dbfd5c1636b038a0aa4029",
       "status": "generated_pending_review",
       "notes": "Лесной хорёк целиком, видны маска на морде, тёмные лапы и хвост. 941×1672."
+    },
+    "chipmunk": {
+      "original": "assets-v2/originals/chipmunk.png",
+      "original_sha256": "dc97b484b48569675091c208c2b34cbca19842a304cb62f388ea56b8d29365c7",
+      "status": "generated_pending_review",
+      "notes": "Сибирский бурундук, второй кадр. Полосы на спине различимы, весь хвост в кадре. 941×1672."
     }
   },
   "blocked": {}
