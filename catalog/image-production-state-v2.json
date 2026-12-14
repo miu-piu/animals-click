@@ -624,6 +624,12 @@
       "original_sha256": "32aa14dffeaacf3be8d67bad0a8b7223195c2daec0d36a63ffca0e7aac1afd18",
       "status": "generated_pending_review",
       "notes": "Сизый голубь в полный рост. Видны переливы на шее и две полосы на крыле. 941×1672."
+    },
+    "crow": {
+      "original": "assets-v2/originals/crow.png",
+      "original_sha256": "4362de460bd773f238850d4d1fa5d3048555d8437b5d24961d38d4bbf93e4e86",
+      "status": "generated_pending_review",
+      "notes": "Серая ворона у воды, целиком. Хорошо видна граница чёрного и серого оперения. 941×1672."
     }
   },
   "blocked": {
