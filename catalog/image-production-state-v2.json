@@ -414,6 +414,12 @@
       "original_sha256": "69b2ac6ed67f602d49e27ce54d44545724f800fb729e89836b342cb3557165f7",
       "status": "generated_pending_review",
       "notes": "Взрослый африканский страус целиком, видны длинная шея и обе ноги. 941×1672."
+    },
+    "meerkat": {
+      "original": "assets-v2/originals/meerkat.png",
+      "original_sha256": "d394cdebd54a41a320fdde4bdcc3ece527f945739112f7040ce9539ca41946fa",
+      "status": "generated_pending_review",
+      "notes": "Сурикат в характерной стойке. Все лапы и тёмный кончик хвоста в кадре. 941×1672."
     }
   },
   "blocked": {
