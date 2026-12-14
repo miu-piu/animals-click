@@ -426,6 +426,12 @@
       "original_sha256": "402763b19922971d3316fe4c007f7aa45832f10bc241723cbf8d950f9337a437",
       "status": "generated_pending_review",
       "notes": "Кошачий лемур сидит на камне. Полосатый хвост целиком в кадре. 941×1672."
+    },
+    "porcupine": {
+      "original": "assets-v2/originals/porcupine.png",
+      "original_sha256": "aff14912c4d28e36ba919b3af33fe7a20713b521b3e1ae1b2b3c73e0506a8ed5",
+      "status": "generated_pending_review",
+      "notes": "Африканский дикобраз, третья попытка. Силуэт и все лапы видны, одна нижняя игла касается левой границы. 941×1672."
     }
   },
   "blocked": {
