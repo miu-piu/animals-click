@@ -246,6 +246,12 @@
       "original_sha256": "e188f9ff13e1e3377c89fe4d06dabb694bf339d95c3979fd971dd610fd24a9a5",
       "status": "generated_pending_review",
       "notes": "Оленёнок целиком, видны пятнистый окрас, большие уши и тонкие ноги. 941×1672."
+    },
+    "moose": {
+      "original": "assets-v2/originals/moose.png",
+      "original_sha256": "23788954e10e0035c633dff19c5997a56da80081564f2aa326544536b079bdc8",
+      "status": "generated_pending_review",
+      "notes": "Взрослый лось в полный рост. Второй кадр, хорошо видны широкие рога, морда и подвес под горлом. 941×1672."
     }
   },
   "blocked": {}
