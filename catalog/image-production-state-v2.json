@@ -576,6 +576,12 @@
       "original_sha256": "69c17af3c0bb184e06e7e9152a804c484e630eea0fbc5dae8c727d4d16298034",
       "status": "generated_pending_review",
       "notes": "Обыкновенный тюлень целиком на камне. Пятнистый окрас и ласты отчётливо видны. 941×1672."
+    },
+    "jellyfish": {
+      "original": "assets-v2/originals/jellyfish.png",
+      "original_sha256": "fd4bbf015822cfcabeb32ba646e1ccd3921bad6904bf8fbd68d8d1e66ebfdf5c",
+      "status": "generated_pending_review",
+      "notes": "Медуза в воде. Полупрозрачный купол и щупальца хорошо различимы на синем фоне. 941×1672."
     }
   },
   "blocked": {
