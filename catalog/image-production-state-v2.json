@@ -108,6 +108,12 @@
       "original_sha256": "a89a4b062a2db6d9f426f34a604153d22a18f0bfcae73624b66cefd75175a4b1",
       "status": "generated_pending_review",
       "notes": "Взрослый осёл в полный рост, длинные уши и копыта полностью видны. 941×1672."
+    },
+    "pig": {
+      "original": "assets-v2/originals/pig.png",
+      "original_sha256": "c704388b977d734664d2490d5670c67c2b04cbfa06074b866decb1fdf26538a9",
+      "status": "generated_pending_review",
+      "notes": "Взрослая домашняя свинья целиком, хорошо видны пятачок, уши и завиток хвоста. 941×1672."
     }
   },
   "blocked": {}
