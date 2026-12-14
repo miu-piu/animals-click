@@ -96,6 +96,12 @@
       "original_sha256": "a6d259e857de416c563d2cdf3633354a3a963a5751913820bd2f131a3dc64e06",
       "status": "generated_pending_review",
       "notes": "Взрослая лошадь целиком, различимы грива, хвост и все четыре копыта. 941×1672."
+    },
+    "foal": {
+      "original": "assets-v2/originals/foal.png",
+      "original_sha256": "cf39132fa5b634d052b6b95fdbb91bb0d952c1ca1fec1d2e6b29d04dd2a20366",
+      "status": "generated_pending_review",
+      "notes": "Жеребёнок в полный рост, длинные ноги и короткая грива хорошо различимы. 941×1672."
     }
   },
   "blocked": {}
