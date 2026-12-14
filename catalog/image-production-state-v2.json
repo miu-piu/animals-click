@@ -588,6 +588,12 @@
       "original_sha256": "a3f32b997eac2059865af9f2f1373328dc7a30c8870edc260499a6735b2aa8a0",
       "status": "generated_pending_review",
       "notes": "Морской краб, третья попытка. Обе клешни целиком, задние ноги частично перекрываются, проверить при просмотре. 941×1672."
+    },
+    "starfish": {
+      "original": "assets-v2/originals/starfish.png",
+      "original_sha256": "8a48cbc6ae93182d8f60312862d1136845b93e046c0d471a741c28e7dea6d6ec",
+      "status": "generated_pending_review",
+      "notes": "Морская звезда на мокром песке. Все пять лучей видны целиком. 941×1672."
     }
   },
   "blocked": {
