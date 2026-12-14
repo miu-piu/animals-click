@@ -396,6 +396,12 @@
       "original_sha256": "35045365b5eed66ad48137d3642fd2a09ae45f41f3d47b1af3e00ea81eac8c2a",
       "status": "generated_pending_review",
       "notes": "Взрослая горилла целиком, видны длинные руки, мощные плечи и характерная опора на кисти. 941×1672."
+    },
+    "cheetah": {
+      "original": "assets-v2/originals/cheetah.png",
+      "original_sha256": "9d3fdfcc66a8e059f120a41df16429ce7aa1814894014e83ab22be532340ff0e",
+      "status": "generated_pending_review",
+      "notes": "Гепард целиком, хорошо различимы чёрные полосы от глаз, пятна на шерсти и длинный хвост. 941×1672."
     }
   },
   "blocked": {
