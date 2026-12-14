@@ -801,10 +801,6 @@
     }
   },
   "blocked": {
-    "mouse": {
-      "attempts": 3,
-      "reason": "species_uncertain_dorsal_stripe_not_visible"
-    },
     "scorpion": {
       "attempts": 3,
       "reason": "watermark_then_uncertain_walking_leg_count"
@@ -836,6 +832,10 @@
     "fly": {
       "attempts": 3,
       "reason": "uncertain_leg_count_or_attachment"
+    },
+    "mouse": {
+      "attempts": 4,
+      "reason": "dorsal_stripe_unclear_tail_tip_obscured"
     }
   }
 }
