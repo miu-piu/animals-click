@@ -198,6 +198,12 @@
       "original_sha256": "e9618b253334bdf6fea2374807d14c247236c550b674c4e5cd88be763759225d",
       "status": "generated_pending_review",
       "notes": "Взрослый индюк целиком, различимы раскрытый хвост, голова и обе ноги. 941×1672."
+    },
+    "fox": {
+      "original": "assets-v2/originals/fox.png",
+      "original_sha256": "73fd7b56c9515ae9ef48de4f5c66eb1097a3eabcd284ba0d5afcaa490a681104",
+      "status": "generated_pending_review",
+      "notes": "Рыжая лисица в полный рост, видны острые уши, тёмные лапы и пушистый хвост с белым концом. 941×1672."
     }
   },
   "blocked": {}
