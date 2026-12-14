@@ -486,6 +486,12 @@
       "original_sha256": "d8d2a06c015959e931767987bb5b681bba7b873ea75f0cb8c3f57c7c61a2fc30",
       "status": "generated_pending_review",
       "notes": "Броненосец целиком, хорошо видны пояса панциря и кольчатый хвост. При проверке уточнить строение передних лап. 941×1672."
+    },
+    "alpaca": {
+      "original": "assets-v2/originals/alpaca.png",
+      "original_sha256": "4bae0e9690cd0a97b1c7c3683adf38b68d03693b1e253db9b1a6f27cb0771527",
+      "status": "generated_pending_review",
+      "notes": "Альпака в полный рост, светлая шерсть хорошо выделяется на зелёном фоне. 941×1672."
     }
   },
   "blocked": {
