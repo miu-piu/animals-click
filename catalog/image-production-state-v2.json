@@ -204,6 +204,12 @@
       "original_sha256": "73fd7b56c9515ae9ef48de4f5c66eb1097a3eabcd284ba0d5afcaa490a681104",
       "status": "generated_pending_review",
       "notes": "Рыжая лисица в полный рост, видны острые уши, тёмные лапы и пушистый хвост с белым концом. 941×1672."
+    },
+    "wolf": {
+      "original": "assets-v2/originals/wolf.png",
+      "original_sha256": "20a6c5e9c241d4817223447929cccab4ac53b15230bba6b2bb4bf7ab2a3089e4",
+      "status": "generated_pending_review",
+      "notes": "Взрослый серый волк целиком. Второй кадр, оба глаза чёткие, все лапы видны. 941×1672."
     }
   },
   "blocked": {}
