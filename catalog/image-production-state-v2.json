@@ -1,0 +1,841 @@
+{
+  "schema_version": "2.0",
+  "catalog_source": "catalog/catalog-v2.json",
+  "first_generation_id": "cat",
+  "first_generation_ordinal": 2,
+  "skipped_ids": [
+    "ari"
+  ],
+  "completed": {
+    "cat": {
+      "original": "assets-v2/originals/cat.png",
+      "original_sha256": "7b06d8295a9f4e5ba8b9318ebee2c0cdcb861872724db237d2e936e3f8eb5e3b",
+      "status": "generated_pending_review",
+      "notes": "Взрослая кошка целиком, видны уши, лапы и хвост. 941×1672."
+    },
+    "kitten": {
+      "original": "assets-v2/originals/kitten.png",
+      "original_sha256": "072cc26bb30bd98fe851409ce97551c9ff93b2ad651306bf80d02f7e3e355f98",
+      "status": "generated_pending_review",
+      "notes": "Котёнок целиком, хорошо видны детские пропорции и хвост. 941×1672."
+    },
+    "dog": {
+      "original": "assets-v2/originals/dog.png",
+      "original_sha256": "a12df40e215f33b8011ef2a34db9da5cb14014391fc1dd74246dedeb2dd2ae7d",
+      "status": "generated_pending_review",
+      "notes": "Взрослый ирландский красный сеттер, все четыре лапы и хвост в кадре. 941×1672."
+    },
+    "puppy": {
+      "original": "assets-v2/originals/puppy.png",
+      "original_sha256": "e1d11ef0db0bc111852d9bca455ea593c8002f5f1e03f31c7a1555f92b584ee2",
+      "status": "generated_pending_review",
+      "notes": "Щенок ирландского красного сеттера целиком, различимы уши, лапы и хвост. 941×1672."
+    },
+    "rabbit": {
+      "original": "assets-v2/originals/rabbit.png",
+      "original_sha256": "8bd9129dc9a69261768500813e6e657dfa3bbe9b03bc2ae464db84d2498e273a",
+      "status": "generated_pending_review",
+      "notes": "Взрослый домашний кролик, длинные уши и лапы в кадре, силуэт читается. 941×1672."
+    },
+    "hamster": {
+      "original": "assets-v2/originals/hamster.png",
+      "original_sha256": "61ddce34561665f8cc9d17037ecf71c0e3b4dc2d07f7cf0a340256c463a162b5",
+      "status": "generated_pending_review",
+      "notes": "Хомяк целиком, видны щёки, уши и четыре лапки. 941×1672."
+    },
+    "guinea_pig": {
+      "original": "assets-v2/originals/guinea_pig.png",
+      "original_sha256": "f4451a986b0e7d40c57c6aed696a4f9275dd4b324bd799d360be037e34671bcf",
+      "status": "generated_pending_review",
+      "notes": "Взрослая морская свинка целиком, характерная мордочка и форма тела. 941×1672."
+    },
+    "pet_rat": {
+      "original": "assets-v2/originals/pet_rat.png",
+      "original_sha256": "c6785281d452ae3a6bd39e37f07b14b3af73eab56e5ea2d895f88765a07300d2",
+      "status": "generated_pending_review",
+      "notes": "Декоративная крыса целиком, видны вытянутая мордочка и длинный хвост. 940×1673."
+    },
+    "budgerigar": {
+      "original": "assets-v2/originals/budgerigar.png",
+      "original_sha256": "92b3c5b2ff45978aa1874672f3d5f06e83edfff3fde75f2dce5814e9caa1b438",
+      "status": "generated_pending_review",
+      "notes": "Волнистый попугайчик целиком, видны рисунок оперения, клюв, лапки и кончик хвоста. 941×1672."
+    },
+    "goldfish": {
+      "original": "assets-v2/originals/goldfish.png",
+      "original_sha256": "1806d0cf1a7460900b036e6cbe8362ce49edf1f3320581cca432959fa236ebb8",
+      "status": "generated_pending_review",
+      "notes": "Золотая рыбка целиком, плавники различимы. Кончик хвоста близко к правому краю. 941×1672."
+    },
+    "tortoise": {
+      "original": "assets-v2/originals/tortoise.png",
+      "original_sha256": "27059c43b3fc3d2cc432443b22913c5d2cda06a177b1d296db3ef5527ff77694",
+      "status": "generated_pending_review",
+      "notes": "Сухопутная черепаха, панцирь и голова хорошо различимы. Передняя лапа близко к правому краю. 941×1672."
+    },
+    "cow": {
+      "original": "assets-v2/originals/cow.png",
+      "original_sha256": "e9da4a9945b3075c6d28489faf9cde9ead496cf8a5379644160171e4b3dd4c92",
+      "status": "generated_pending_review",
+      "notes": "Взрослая корова, видны рога, вымя, хвост и четыре ноги. Ухо близко к краю кадра. 941×1672."
+    },
+    "bull": {
+      "original": "assets-v2/originals/bull.png",
+      "original_sha256": "34aa4c5a3518187a19c97bb9247c4c46e1e8c525f7972712bc0d13c539b9bff1",
+      "status": "generated_pending_review",
+      "notes": "Взрослый бык целиком, рога и копыта в кадре, хвост частично за ногой. 941×1672."
+    },
+    "calf": {
+      "original": "assets-v2/originals/calf.png",
+      "original_sha256": "3fb46012db82db2a2b2234bbd462d278aa16feae4698df5382b224e68838fc55",
+      "status": "generated_pending_review",
+      "notes": "Телёнок в полный рост, видны детские пропорции, трава частично закрывает копыта. 941×1672."
+    },
+    "horse": {
+      "original": "assets-v2/originals/horse.png",
+      "original_sha256": "a6d259e857de416c563d2cdf3633354a3a963a5751913820bd2f131a3dc64e06",
+      "status": "generated_pending_review",
+      "notes": "Взрослая лошадь целиком, различимы грива, хвост и все четыре копыта. 941×1672."
+    },
+    "foal": {
+      "original": "assets-v2/originals/foal.png",
+      "original_sha256": "cf39132fa5b634d052b6b95fdbb91bb0d952c1ca1fec1d2e6b29d04dd2a20366",
+      "status": "generated_pending_review",
+      "notes": "Жеребёнок в полный рост, длинные ноги и короткая грива хорошо различимы. 941×1672."
+    },
+    "donkey": {
+      "original": "assets-v2/originals/donkey.png",
+      "original_sha256": "a89a4b062a2db6d9f426f34a604153d22a18f0bfcae73624b66cefd75175a4b1",
+      "status": "generated_pending_review",
+      "notes": "Взрослый осёл в полный рост, длинные уши и копыта полностью видны. 941×1672."
+    },
+    "pig": {
+      "original": "assets-v2/originals/pig.png",
+      "original_sha256": "c704388b977d734664d2490d5670c67c2b04cbfa06074b866decb1fdf26538a9",
+      "status": "generated_pending_review",
+      "notes": "Взрослая домашняя свинья целиком, хорошо видны пятачок, уши и завиток хвоста. 941×1672."
+    },
+    "piglet": {
+      "original": "assets-v2/originals/piglet.png",
+      "original_sha256": "f26d2d29c5959ef92a459e5553c2323907e26bbed546669db99400662b5b1b62",
+      "status": "generated_pending_review",
+      "notes": "Поросёнок целиком, различимы уши, пятачок, копытца и хвост. 941×1672."
+    },
+    "goat": {
+      "original": "assets-v2/originals/goat.png",
+      "original_sha256": "0817e3d6476bfc2de28344243a187fb0193288ec2062762fbc742a82cea98abd",
+      "status": "generated_pending_review",
+      "notes": "Взрослая коза целиком, рога, бородка, вымя и копыта видны. 941×1672."
+    },
+    "goat_kid": {
+      "original": "assets-v2/originals/goat_kid.png",
+      "original_sha256": "338310bf101d56737e25f9fd703425f1dc3ba5dc32a7632e5f6292de0b32384c",
+      "status": "generated_pending_review",
+      "notes": "Козлёнок в полный рост, хорошо видны маленькие рожки и короткий хвост. 941×1672."
+    },
+    "sheep": {
+      "original": "assets-v2/originals/sheep.png",
+      "original_sha256": "0aabe594a03e72ce2434101a15d861ffbd58ce2a4902accc88afc88a4225e95c",
+      "status": "generated_pending_review",
+      "notes": "Взрослая овца целиком, хорошо видна густая волнистая шерсть и все четыре ноги. 941×1672."
+    },
+    "ram": {
+      "original": "assets-v2/originals/ram.png",
+      "original_sha256": "f57b6c5764493831bcf1c46b50ad9eb4eb928235e693a277ac2c6c03da435e49",
+      "status": "generated_pending_review",
+      "notes": "Взрослый баран целиком, отчётливо видны оба закрученных рога и копыта. 940×1672."
+    },
+    "lamb": {
+      "original": "assets-v2/originals/lamb.png",
+      "original_sha256": "7b66a148b9ce06083ea5d1df42c61b9525d98130a8ec48ff4a4dc8284bc4b9cd",
+      "status": "generated_pending_review",
+      "notes": "Ягнёнок целиком, детские пропорции и кудрявая шерсть. На втором кадре лучше видны копытца. 941×1672."
+    },
+    "hen": {
+      "original": "assets-v2/originals/hen.png",
+      "original_sha256": "bba4847add4e3b912fcd84d84d68593104defe27edc8262a8d7cfa2c67f623b3",
+      "status": "generated_pending_review",
+      "notes": "Курица целиком, отчётливо видны гребень, клюв, крыло, хвост и лапы. 941×1672."
+    },
+    "rooster": {
+      "original": "assets-v2/originals/rooster.png",
+      "original_sha256": "25263bfdf28db3c5e43ec0762eddde30e4b65ef31f0382f868aafbaa4212c757",
+      "status": "generated_pending_review",
+      "notes": "Взрослый петух в полный рост, крупный гребень и хвост целиком. Крайнее перо близко к левой границе. 941×1672."
+    },
+    "chick": {
+      "original": "assets-v2/originals/chick.png",
+      "original_sha256": "8f09fe7c3cf142e073d1977dfebe90075f7b1d38f1b86f44a9f81744d8f0809a",
+      "status": "generated_pending_review",
+      "notes": "Цыплёнок целиком, хорошо различимы пух, клюв и обе лапки. 941×1672."
+    },
+    "duck": {
+      "original": "assets-v2/originals/duck.png",
+      "original_sha256": "70a3d169df468b5e876e85354559c22eb815dafd483d3a57ce36a265db1bd5ee",
+      "status": "generated_pending_review",
+      "notes": "Взрослая домашняя утка целиком, отчётливо видны плоский клюв и перепончатые лапы. 941×1672."
+    },
+    "duckling": {
+      "original": "assets-v2/originals/duckling.png",
+      "original_sha256": "6b2a6615a71d0f1bdab1be6fe3339c5624930be0fe53b5775bed1a4320135c03",
+      "status": "generated_pending_review",
+      "notes": "Утёнок целиком, хорошо видны пух, широкий клюв и перепонки на лапках. 941×1672."
+    },
+    "goose": {
+      "original": "assets-v2/originals/goose.png",
+      "original_sha256": "3200599cf5454e10fa3fa7e4a3e6594788c2f99a1fedddc0f9e532aec526304e",
+      "status": "generated_pending_review",
+      "notes": "Взрослый гусь целиком, видны длинная шея, клюв, хвост и перепончатые лапы. 941×1672."
+    },
+    "gosling": {
+      "original": "assets-v2/originals/gosling.png",
+      "original_sha256": "fd5ff66c920095ba8db2fa8a7858936b3df97b2de961a8b603794302891670bb",
+      "status": "generated_pending_review",
+      "notes": "Гусёнок целиком, хорошо видны удлинённая шея, пух и обе лапки. 941×1672."
+    },
+    "turkey": {
+      "original": "assets-v2/originals/turkey.png",
+      "original_sha256": "e9618b253334bdf6fea2374807d14c247236c550b674c4e5cd88be763759225d",
+      "status": "generated_pending_review",
+      "notes": "Взрослый индюк целиком, различимы раскрытый хвост, голова и обе ноги. 941×1672."
+    },
+    "fox": {
+      "original": "assets-v2/originals/fox.png",
+      "original_sha256": "73fd7b56c9515ae9ef48de4f5c66eb1097a3eabcd284ba0d5afcaa490a681104",
+      "status": "generated_pending_review",
+      "notes": "Рыжая лисица в полный рост, видны острые уши, тёмные лапы и пушистый хвост с белым концом. 941×1672."
+    },
+    "wolf": {
+      "original": "assets-v2/originals/wolf.png",
+      "original_sha256": "20a6c5e9c241d4817223447929cccab4ac53b15230bba6b2bb4bf7ab2a3089e4",
+      "status": "generated_pending_review",
+      "notes": "Взрослый серый волк целиком. Второй кадр, оба глаза чёткие, все лапы видны. 941×1672."
+    },
+    "brown_bear": {
+      "original": "assets-v2/originals/brown_bear.png",
+      "original_sha256": "c437073935ba3e63bdf83f3a2b96595103e181a9eef82b1ad4db637c1b4a38b3",
+      "status": "generated_pending_review",
+      "notes": "Взрослый бурый медведь целиком, хорошо видны округлые уши, массивные лапы и когти. 941×1672."
+    },
+    "hare": {
+      "original": "assets-v2/originals/hare.png",
+      "original_sha256": "8e239d0b67bf23534d65649a3b259fd7f772d721987dee9553c9df95b949dcfc",
+      "status": "generated_pending_review",
+      "notes": "Заяц-русак целиком, длинные уши с тёмными концами и задние лапы хорошо различимы. 941×1672."
+    },
+    "squirrel": {
+      "original": "assets-v2/originals/squirrel.png",
+      "original_sha256": "54b6469de1f5151f148639bed13a4b7cfead86cdc09fce85877d41b02ab82547",
+      "status": "generated_pending_review",
+      "notes": "Рыжая белка целиком, видны кисточки на ушах, лапы с орехом и пушистый хвост. 941×1672."
+    },
+    "hedgehog": {
+      "original": "assets-v2/originals/hedgehog.png",
+      "original_sha256": "6187ac4fe96414dd6cc30690a08c42cd16bb5751d3f488ab8084dc9c574ac144",
+      "status": "generated_pending_review",
+      "notes": "Обыкновенный ёж целиком, хорошо различимы иглы, вытянутая мордочка и передние лапы. 941×1672."
+    },
+    "deer": {
+      "original": "assets-v2/originals/deer.png",
+      "original_sha256": "abab9e315e652119b78e96ca46addef485dab97e826f3021a196ec06de7426f9",
+      "status": "generated_pending_review",
+      "notes": "Взрослый благородный олень в полный рост, ветвистые рога полностью в кадре. 941×1672."
+    },
+    "fawn": {
+      "original": "assets-v2/originals/fawn.png",
+      "original_sha256": "e188f9ff13e1e3377c89fe4d06dabb694bf339d95c3979fd971dd610fd24a9a5",
+      "status": "generated_pending_review",
+      "notes": "Оленёнок целиком, видны пятнистый окрас, большие уши и тонкие ноги. 941×1672."
+    },
+    "moose": {
+      "original": "assets-v2/originals/moose.png",
+      "original_sha256": "23788954e10e0035c633dff19c5997a56da80081564f2aa326544536b079bdc8",
+      "status": "generated_pending_review",
+      "notes": "Взрослый лось в полный рост. Второй кадр, хорошо видны широкие рога, морда и подвес под горлом. 941×1672."
+    },
+    "wild_boar": {
+      "original": "assets-v2/originals/wild_boar.png",
+      "original_sha256": "96cb471b8ec2d7a51e81f82ba4591a11dd70c2bb48932491b9352bdcfa89c458",
+      "status": "generated_pending_review",
+      "notes": "Дикий кабан целиком, видны щетина, вытянутое рыло, клыки и копыта. 941×1672."
+    },
+    "lynx": {
+      "original": "assets-v2/originals/lynx.png",
+      "original_sha256": "73b8df7458e0e6e8bb97fe5c5ff0ffd9e5c90b6aee51069b228f95b4d69eddeb",
+      "status": "generated_pending_review",
+      "notes": "Евразийская рысь целиком, видны кисточки на ушах, широкие лапы и короткий хвост. 941×1672."
+    },
+    "raccoon": {
+      "original": "assets-v2/originals/raccoon.png",
+      "original_sha256": "55783a8558545a542c112118c6d11c217de7b5610a007b5445ce0fb573b7762e",
+      "status": "generated_pending_review",
+      "notes": "Енот-полоскун целиком, видны тёмная маска, пальцы на лапах и полосатый хвост. 941×1672."
+    },
+    "badger": {
+      "original": "assets-v2/originals/badger.png",
+      "original_sha256": "8c2207612a1a12e07ab62e11cd8ca6b797c7868f78d9f66fd86b0c704995d383",
+      "status": "generated_pending_review",
+      "notes": "Европейский барсук целиком, различимы продольные полосы на голове и когти. 941×1672."
+    },
+    "beaver": {
+      "original": "assets-v2/originals/beaver.png",
+      "original_sha256": "ed209cfdc8bef7913dd952ee654317afb2d39d698326f94402cb2e7294cb5cd7",
+      "status": "generated_pending_review",
+      "notes": "Речной бобр целиком, хорошо видны передние лапы на ветке и плоский хвост у левого края. 941×1672."
+    },
+    "otter": {
+      "original": "assets-v2/originals/otter.png",
+      "original_sha256": "e704244a3b4d145e3e1d32f7a7b7d8ea6540a691bbeb05d223ba72894dc381f1",
+      "status": "generated_pending_review",
+      "notes": "Речная выдра целиком, видны усы и сужающийся хвост. Второй кадр без постороннего значка. 941×1672."
+    },
+    "ferret": {
+      "original": "assets-v2/originals/ferret.png",
+      "original_sha256": "46905548620597959870d9dbe594bffe3582a12860dbfd5c1636b038a0aa4029",
+      "status": "generated_pending_review",
+      "notes": "Лесной хорёк целиком, видны маска на морде, тёмные лапы и хвост. 941×1672."
+    },
+    "chipmunk": {
+      "original": "assets-v2/originals/chipmunk.png",
+      "original_sha256": "dc97b484b48569675091c208c2b34cbca19842a304cb62f388ea56b8d29365c7",
+      "status": "generated_pending_review",
+      "notes": "Сибирский бурундук, второй кадр. Полосы на спине различимы, весь хвост в кадре. 941×1672."
+    },
+    "mole": {
+      "original": "assets-v2/originals/mole.png",
+      "original_sha256": "7888afb1733ee6641205f11ac90eac99c0dfb34df432e98f3ba434cd3b82a282",
+      "status": "generated_pending_review",
+      "notes": "Европейский крот, второй кадр. Видны вытянутый нос и широкие роющие лапы, задние скрыты землёй. 941×1672."
+    },
+    "amur_tiger": {
+      "original": "assets-v2/originals/amur_tiger.png",
+      "original_sha256": "13c6df87d158e6e399c50c8abd0e0fbb544b178c643c59e150356c846dadddb8",
+      "status": "generated_pending_review",
+      "notes": "Взрослый амурский тигр целиком, видны полосы, лапы и хвост. Второй кадр без значка. 941×1672."
+    },
+    "amur_leopard": {
+      "original": "assets-v2/originals/amur_leopard.png",
+      "original_sha256": "633f241e2106c4d15be1c663a59ae245ea68707dcc374c1faffb6f90a3d3859f",
+      "status": "generated_pending_review",
+      "notes": "Взрослый леопард в полный рост, пятна на шерсти различимы, хвост и лапы в кадре. 941×1672."
+    },
+    "snow_leopard": {
+      "original": "assets-v2/originals/snow_leopard.png",
+      "original_sha256": "969f4abd7d2c0e392a6114db187fa953c338b1764a5e98dacd221cdbebd6d0ec",
+      "status": "generated_pending_review",
+      "notes": "Ирбис целиком, видны четыре широкие лапы и толстый хвост с загнутым концом. Четвёртый кадр. 941×1672."
+    },
+    "giant_panda": {
+      "original": "assets-v2/originals/giant_panda.png",
+      "original_sha256": "b8f2db2f14b18f33fba962b17ed2acd7e7abeb4612319a83d4beb27e73ab684a",
+      "status": "generated_pending_review",
+      "notes": "Взрослая большая панда целиком, различимы округлые уши, пятна вокруг глаз и четыре лапы. 941×1672."
+    },
+    "red_panda": {
+      "original": "assets-v2/originals/red_panda.png",
+      "original_sha256": "047bf5b8ff97f796dc51da70846f8bda10db953bd17d1631f546420791b8e948",
+      "status": "generated_pending_review",
+      "notes": "Малая панда, второй кадр без значка. Хорошо видны морда и полосатый хвост, дальняя задняя лапа за ближней. 941×1672."
+    },
+    "yak": {
+      "original": "assets-v2/originals/yak.png",
+      "original_sha256": "0addad623aed741bb7d927bb3f513754222131d57046377f76a7bc69fac2292d",
+      "status": "generated_pending_review",
+      "notes": "Взрослый домашний як, рога и четыре копыта в кадре, хорошо видна длинная шерсть. 941×1672."
+    },
+    "lion": {
+      "original": "assets-v2/originals/lion.png",
+      "original_sha256": "a1e96f2178d5068874203590ffc82bed0253ea24f37e5eeeadb8c481e2286780",
+      "status": "generated_pending_review",
+      "notes": "Взрослый лев целиком, отчётливо видны грива, лапы и кисточка на хвосте. 941×1672."
+    },
+    "lioness": {
+      "original": "assets-v2/originals/lioness.png",
+      "original_sha256": "5f8ff42c2ab21eaecd1a928d7aaa0e4aafe28c24e17bc45c58dc7743cf22c0d5",
+      "status": "generated_pending_review",
+      "notes": "Взрослая львица целиком, все четыре лапы и кисточка хвоста в кадре. 941×1672."
+    },
+    "elephant": {
+      "original": "assets-v2/originals/elephant.png",
+      "original_sha256": "8d980b21d65eb5e010d4a6e6e417d6fa94b69f55cdcf87d6a13b5eea7f554ba7",
+      "status": "generated_pending_review",
+      "notes": "Африканский слон целиком, видны большие уши, хобот, бивни и хвост. Ухо близко к левой границе. 941×1672."
+    },
+    "giraffe": {
+      "original": "assets-v2/originals/giraffe.png",
+      "original_sha256": "1bc3b0c3d79c114aed7be09a57cef8f37ae2ee2be69f261be578d7f5cd5952f4",
+      "status": "generated_pending_review",
+      "notes": "Жираф в полный рост от рожек до копыт, хорошо различимы длинная шея и пятна. 941×1672."
+    },
+    "zebra": {
+      "original": "assets-v2/originals/zebra.png",
+      "original_sha256": "d1a64109ad6a382ca39a421d291a49325b8bb965570661c5891de6c799a3fb7d",
+      "status": "generated_pending_review",
+      "notes": "Равнинная зебра в полный рост, отчётливые полосы, короткая грива, хвост и копыта в кадре. 941×1672."
+    },
+    "rhinoceros": {
+      "original": "assets-v2/originals/rhinoceros.png",
+      "original_sha256": "a424e306ca95b99297c83111c2e1df5df53090fb5b907d7d2f3eaa40ad71654a",
+      "status": "generated_pending_review",
+      "notes": "Белый носорог целиком, два рога и четыре ноги в кадре. Третий кадр, при приёмке проверить форму губы. 941×1672."
+    },
+    "hippopotamus": {
+      "original": "assets-v2/originals/hippopotamus.png",
+      "original_sha256": "4ac7faa21461bb66858c5b95728005c564903f2c7143938073762b44cc70b05b",
+      "status": "generated_pending_review",
+      "notes": "Взрослый гиппопотам целиком, различимы широкая морда, маленькие уши и четыре ноги. 941×1672."
+    },
+    "monkey": {
+      "original": "assets-v2/originals/monkey.png",
+      "original_sha256": "d3b5051edf047c6ad2c9eb2b8b1852b004abb9343d91ca8f3fe8bb243a1b4ca6",
+      "status": "generated_pending_review",
+      "notes": "Взрослая мартышка, на втором кадре длинный хвост виден до кончика, морда чёткая. 941×1672."
+    },
+    "gorilla": {
+      "original": "assets-v2/originals/gorilla.png",
+      "original_sha256": "35045365b5eed66ad48137d3642fd2a09ae45f41f3d47b1af3e00ea81eac8c2a",
+      "status": "generated_pending_review",
+      "notes": "Взрослая горилла целиком, видны длинные руки, мощные плечи и характерная опора на кисти. 941×1672."
+    },
+    "cheetah": {
+      "original": "assets-v2/originals/cheetah.png",
+      "original_sha256": "9d3fdfcc66a8e059f120a41df16429ce7aa1814894014e83ab22be532340ff0e",
+      "status": "generated_pending_review",
+      "notes": "Гепард целиком, хорошо различимы чёрные полосы от глаз, пятна на шерсти и длинный хвост. 941×1672."
+    },
+    "hyena": {
+      "original": "assets-v2/originals/hyena.png",
+      "original_sha256": "f32ae2942cc7c72b21e66b1c600a223b5b5fb8febfed4e6c684a2e042eb8fa2d",
+      "status": "generated_pending_review",
+      "notes": "Пятнистая гиена в полный рост. На втором кадре видны покатая спина, округлые уши и хвост. 941×1672."
+    },
+    "ostrich": {
+      "original": "assets-v2/originals/ostrich.png",
+      "original_sha256": "69b2ac6ed67f602d49e27ce54d44545724f800fb729e89836b342cb3557165f7",
+      "status": "generated_pending_review",
+      "notes": "Взрослый африканский страус целиком, видны длинная шея и обе ноги. 941×1672."
+    },
+    "meerkat": {
+      "original": "assets-v2/originals/meerkat.png",
+      "original_sha256": "d394cdebd54a41a320fdde4bdcc3ece527f945739112f7040ce9539ca41946fa",
+      "status": "generated_pending_review",
+      "notes": "Сурикат в характерной стойке. Все лапы и тёмный кончик хвоста в кадре. 941×1672."
+    },
+    "lemur": {
+      "original": "assets-v2/originals/lemur.png",
+      "original_sha256": "402763b19922971d3316fe4c007f7aa45832f10bc241723cbf8d950f9337a437",
+      "status": "generated_pending_review",
+      "notes": "Кошачий лемур сидит на камне. Полосатый хвост целиком в кадре. 941×1672."
+    },
+    "porcupine": {
+      "original": "assets-v2/originals/porcupine.png",
+      "original_sha256": "aff14912c4d28e36ba919b3af33fe7a20713b521b3e1ae1b2b3c73e0506a8ed5",
+      "status": "generated_pending_review",
+      "notes": "Африканский дикобраз, третья попытка. Силуэт и все лапы видны, одна нижняя игла касается левой границы. 941×1672."
+    },
+    "kangaroo": {
+      "original": "assets-v2/originals/kangaroo.png",
+      "original_sha256": "603bc5f44d4c649b4350ca530958a2956ea8162fed6ff99d391a98f7f0f92d9a",
+      "status": "generated_pending_review",
+      "notes": "Рыжий кенгуру в полный рост. Уши, лапы и хвост в кадре, хвост близко к левому краю. 941×1672."
+    },
+    "koala": {
+      "original": "assets-v2/originals/koala.png",
+      "original_sha256": "d8df88f73209e0a6e80e618ae2c89716cccd9ddc4e4dd637fd2003c4b2081281",
+      "status": "generated_pending_review",
+      "notes": "Взрослая коала на ветке. Видны пушистые уши, широкий нос и когти. 941×1672."
+    },
+    "wombat": {
+      "original": "assets-v2/originals/wombat.png",
+      "original_sha256": "7bbefd9c2dccd677434031b2da0bcf2ff2d4ef2a2296cc59eb51d972093a7ac3",
+      "status": "generated_pending_review",
+      "notes": "Взрослый вомбат целиком. Хорошо видны массивный корпус и короткие лапы. 941×1672."
+    },
+    "platypus": {
+      "original": "assets-v2/originals/platypus.png",
+      "original_sha256": "11ded32e7d327150015f8d1884eceb8c0900896f784a62e3b7eb43a7cf10e802",
+      "status": "generated_pending_review",
+      "notes": "Утконос у воды, третья попытка. Клюв и плоский хвост целиком, на ближних лапах различимы перепонки. 941×1672."
+    },
+    "emu": {
+      "original": "assets-v2/originals/emu.png",
+      "original_sha256": "f6e18ffbd4f1652b7d3694e845a6c77bdf12d322831e4ec700d13fa0ae77ebc8",
+      "status": "generated_pending_review",
+      "notes": "Взрослый эму в полный рост. Видны длинные ноги и характерное рыхлое оперение. 941×1672."
+    },
+    "capybara": {
+      "original": "assets-v2/originals/capybara.png",
+      "original_sha256": "2a8c268c3a0f708f7e1cde43ccb8806f15c4a8bfdfcb6d235373c6b3ec54ca83",
+      "status": "generated_pending_review",
+      "notes": "Капибара на берегу. Хорошо видны морда, уши и все четыре лапы. 941×1672."
+    },
+    "sloth": {
+      "original": "assets-v2/originals/sloth.png",
+      "original_sha256": "12c565bc1174c243efbc333d3556ca144556da2c5fb1d81afd9e6e3b9cb9f7d9",
+      "status": "generated_pending_review",
+      "notes": "Трёхпалый ленивец на ветке, целиком. На обеих передних лапах отчётливо видны три когтя. 941×1672."
+    },
+    "anteater": {
+      "original": "assets-v2/originals/anteater.png",
+      "original_sha256": "b14254a57ee834ff2b830e6a6b3ef2423cc158fcec2790a5ebddfc1cf1ff2fac",
+      "status": "generated_pending_review",
+      "notes": "Гигантский муравьед. Длинная морда, контрастная полоса и пышный хвост в кадре. 940×1672."
+    },
+    "armadillo": {
+      "original": "assets-v2/originals/armadillo.png",
+      "original_sha256": "d8d2a06c015959e931767987bb5b681bba7b873ea75f0cb8c3f57c7c61a2fc30",
+      "status": "generated_pending_review",
+      "notes": "Броненосец целиком, хорошо видны пояса панциря и кольчатый хвост. При проверке уточнить строение передних лап. 941×1672."
+    },
+    "alpaca": {
+      "original": "assets-v2/originals/alpaca.png",
+      "original_sha256": "4bae0e9690cd0a97b1c7c3683adf38b68d03693b1e253db9b1a6f27cb0771527",
+      "status": "generated_pending_review",
+      "notes": "Альпака в полный рост, светлая шерсть хорошо выделяется на зелёном фоне. 941×1672."
+    },
+    "polar_bear": {
+      "original": "assets-v2/originals/polar_bear.png",
+      "original_sha256": "254aa297626777424110c7c929cfcb5b3d0525ba696039b40834156c53d0e36d",
+      "status": "generated_pending_review",
+      "notes": "Белый медведь целиком на снегу. Силуэт различим на фоне воды и неба. 941×1672."
+    },
+    "arctic_fox": {
+      "original": "assets-v2/originals/arctic_fox.png",
+      "original_sha256": "81837af2b6e4fad97f3d4e7d4a7e74e18583b0825aa66ba5a06c9220b6ac366b",
+      "status": "generated_pending_review",
+      "notes": "Песец в зимнем меху. Видны маленькие уши, лапы и весь пушистый хвост. 941×1672."
+    },
+    "reindeer": {
+      "original": "assets-v2/originals/reindeer.png",
+      "original_sha256": "12b015e8e68e0b7cf6b031849baed95cd8fa6f4d4059a5ff6f656e7e4aefc0fa",
+      "status": "generated_pending_review",
+      "notes": "Северный олень в полный рост. Рога и копыта полностью в кадре. 941×1672."
+    },
+    "camel": {
+      "original": "assets-v2/originals/camel.png",
+      "original_sha256": "6dd6749591ea1fa1c9dc5e60750a941ad6b8f3e9a43db7d550e57feaf93fda99",
+      "status": "generated_pending_review",
+      "notes": "Взрослый двугорбый верблюд целиком. Оба горба отчётливо разделены. 941×1672."
+    },
+    "fennec": {
+      "original": "assets-v2/originals/fennec.png",
+      "original_sha256": "ddf669f6c5f22af4babd3eb42f1bd744e7323d8e70a31f327f3b84afa6f35960",
+      "status": "generated_pending_review",
+      "notes": "Фенек на песке. Крупные уши, лапы и тёмный кончик хвоста полностью видны. 941×1672."
+    },
+    "jerboa": {
+      "original": "assets-v2/originals/jerboa.png",
+      "original_sha256": "b9013db425343cbfba91046fed278eadad830f1a36feb3826cecbb39a9533f78",
+      "status": "generated_pending_review",
+      "notes": "Тушканчик целиком. Хорошо видны удлинённые задние лапы и контрастная кисточка на хвосте. 941×1672."
+    },
+    "frog": {
+      "original": "assets-v2/originals/frog.png",
+      "original_sha256": "503f19a56a85ec7d95a638b183072e13ffc46e0d83b829602a9dad8ade7e515b",
+      "status": "generated_pending_review",
+      "notes": "Зелёная лягушка целиком у воды. Видны пятнистая кожа, глаза и сложенные задние конечности сбоку. 941×1672."
+    },
+    "pike": {
+      "original": "assets-v2/originals/pike.png",
+      "original_sha256": "b83decb6555946adb165a53282f56203d6d0f66370e07156fbbf0e1a125168a9",
+      "status": "generated_pending_review",
+      "notes": "Щука в профиль под водой. Вытянутая голова, плавники и хвост целиком в кадре. 941×1672."
+    },
+    "catfish": {
+      "original": "assets-v2/originals/catfish.png",
+      "original_sha256": "d4f0dd4f62b4fd9a59c0b0b554e62f9049294fe75be1135b40e0ac97e62cf2ea",
+      "status": "generated_pending_review",
+      "notes": "Европейский сом на мелководье. На третьем кадре оба длинных уса и хвост полностью видны. 941×1672."
+    },
+    "crucian_carp": {
+      "original": "assets-v2/originals/crucian_carp.png",
+      "original_sha256": "6ce2551a11a65c0e0863a8c7aedc550fbca0aa12f91d28dce283112563d7940b",
+      "status": "generated_pending_review",
+      "notes": "Серебряный карась в профиль. Видны чешуя и плавники, голова и хвост близко к краям. 941×1672."
+    },
+    "dolphin": {
+      "original": "assets-v2/originals/dolphin.png",
+      "original_sha256": "03b8244e58085adf1dad6383ad42cee28c366f0b5d2174acef8b4145d03849fb",
+      "status": "generated_pending_review",
+      "notes": "Афалина в прыжке над водой. Видны оба грудных плавника, спинной плавник и хвост. 941×1672."
+    },
+    "ray": {
+      "original": "assets-v2/originals/ray.png",
+      "original_sha256": "cefccbf39a7b13f78984a2d57a2e933bd960508664679f5cb7b6cbb3eda9d4eb",
+      "status": "generated_pending_review",
+      "notes": "Скат-хвостокол на песчаном дне. Диск и длинный тонкий хвост полностью в кадре. 941×1672."
+    },
+    "walrus": {
+      "original": "assets-v2/originals/walrus.png",
+      "original_sha256": "885582187cfb09e3c809682064902294683a0ff37578636a2ad92538a3e2f888",
+      "status": "generated_pending_review",
+      "notes": "Морж на льду. На втором кадре оба бивня и ласты видны, слева небольшой отступ. 941×1672."
+    },
+    "seal": {
+      "original": "assets-v2/originals/seal.png",
+      "original_sha256": "69c17af3c0bb184e06e7e9152a804c484e630eea0fbc5dae8c727d4d16298034",
+      "status": "generated_pending_review",
+      "notes": "Обыкновенный тюлень целиком на камне. Пятнистый окрас и ласты отчётливо видны. 941×1672."
+    },
+    "jellyfish": {
+      "original": "assets-v2/originals/jellyfish.png",
+      "original_sha256": "fd4bbf015822cfcabeb32ba646e1ccd3921bad6904bf8fbd68d8d1e66ebfdf5c",
+      "status": "generated_pending_review",
+      "notes": "Медуза в воде. Полупрозрачный купол и щупальца хорошо различимы на синем фоне. 941×1672."
+    },
+    "crab": {
+      "original": "assets-v2/originals/crab.png",
+      "original_sha256": "a3f32b997eac2059865af9f2f1373328dc7a30c8870edc260499a6735b2aa8a0",
+      "status": "generated_pending_review",
+      "notes": "Морской краб, третья попытка. Обе клешни целиком, задние ноги частично перекрываются, проверить при просмотре. 941×1672."
+    },
+    "starfish": {
+      "original": "assets-v2/originals/starfish.png",
+      "original_sha256": "8a48cbc6ae93182d8f60312862d1136845b93e046c0d471a741c28e7dea6d6ec",
+      "status": "generated_pending_review",
+      "notes": "Морская звезда на мокром песке. Все пять лучей видны целиком. 941×1672."
+    },
+    "seahorse": {
+      "original": "assets-v2/originals/seahorse.png",
+      "original_sha256": "e7f4e79810e023f8c1adcdba39e6673b4001c6888cecddebe41e9cb8c382db10",
+      "status": "generated_pending_review",
+      "notes": "Морской конёк в профиль. Видны трубчатое рыло, спинной плавник и хвост, обвивающий водоросль. 941×1672."
+    },
+    "sea_turtle": {
+      "original": "assets-v2/originals/sea_turtle.png",
+      "original_sha256": "0bfe8370ddec08f8921b6e3109db9bc324670b7a5cd84f91a3367a8e8a07c1f5",
+      "status": "generated_pending_review",
+      "notes": "Зелёная морская черепаха в воде. Видны голова, весь панцирь и четыре ласта. 941×1672."
+    },
+    "clownfish": {
+      "original": "assets-v2/originals/clownfish.png",
+      "original_sha256": "f8442da5408e41403211220a34e4ea347047d13edfbf0eb3877d90d3432bb61e",
+      "status": "generated_pending_review",
+      "notes": "Рыба-клоун в профиль. Видны три белые полосы, плавники и хвост. 941×1672."
+    },
+    "sparrow": {
+      "original": "assets-v2/originals/sparrow.png",
+      "original_sha256": "7515de972149369e42d358c6b62c70658d402c6b2024c9db964e51ca4d29bc1e",
+      "status": "generated_pending_review",
+      "notes": "Домовый воробей на ветке. Видны клюв, чёрное горло, обе лапы и весь хвост. 941×1672."
+    },
+    "pigeon": {
+      "original": "assets-v2/originals/pigeon.png",
+      "original_sha256": "32aa14dffeaacf3be8d67bad0a8b7223195c2daec0d36a63ffca0e7aac1afd18",
+      "status": "generated_pending_review",
+      "notes": "Сизый голубь в полный рост. Видны переливы на шее и две полосы на крыле. 941×1672."
+    },
+    "crow": {
+      "original": "assets-v2/originals/crow.png",
+      "original_sha256": "4362de460bd773f238850d4d1fa5d3048555d8437b5d24961d38d4bbf93e4e86",
+      "status": "generated_pending_review",
+      "notes": "Серая ворона у воды, целиком. Хорошо видна граница чёрного и серого оперения. 941×1672."
+    },
+    "magpie": {
+      "original": "assets-v2/originals/magpie.png",
+      "original_sha256": "b29a1ac4676735bd34aba99389c57421ed9766dab861de5aa6c1b5a4d86a1885",
+      "status": "generated_pending_review",
+      "notes": "Сорока на ветке. Видны белые бока, переливы на крыле и весь длинный хвост. 941×1672."
+    },
+    "owl": {
+      "original": "assets-v2/originals/owl.png",
+      "original_sha256": "f18c56577c795bf29f2499c1e5fe44b074c7ef47d16773a8440614c5cbaac0b9",
+      "status": "generated_pending_review",
+      "notes": "Неясыть на ветке. Видны округлый лицевой диск, тёмные глаза, когти и конец хвоста. 941×1672."
+    },
+    "eagle": {
+      "original": "assets-v2/originals/eagle.png",
+      "original_sha256": "cc42519fff5465c72dd28d467de3aa5d4ed5b2bc3183d55d69f311039f71c53d",
+      "status": "generated_pending_review",
+      "notes": "Беркут целиком на скале. Видны золотистый затылок, загнутый клюв и когти. 940×1672."
+    },
+    "stork": {
+      "original": "assets-v2/originals/stork.png",
+      "original_sha256": "2d61fda4236008fe52160d3abdb704302a91306fbdefc25bbcc8e67dca7c1a2a",
+      "status": "generated_pending_review",
+      "notes": "Белый аист в полный рост. Длинный клюв и ноги в кадре, пальцы частично в траве. 941×1672."
+    },
+    "woodpecker": {
+      "original": "assets-v2/originals/woodpecker.png",
+      "original_sha256": "6a2d7cd4ea92b091cec3f88c18b69e97ead6b19eaba4e601af8e4ec04db15c3e",
+      "status": "generated_pending_review",
+      "notes": "Большой пёстрый дятел на стволе. Видны прямой клюв, красный затылок и подхвостье. 941×1672."
+    },
+    "cuckoo": {
+      "original": "assets-v2/originals/cuckoo.png",
+      "original_sha256": "d3f4b692552dd4876d1cf70014edfcb082ee50e6e81055ee1b76d64f8047df83",
+      "status": "generated_pending_review",
+      "notes": "Обыкновенная кукушка на ветке. Хорошо видны поперечные полосы на брюшке и длинный хвост. 941×1672."
+    },
+    "flamingo": {
+      "original": "assets-v2/originals/flamingo.png",
+      "original_sha256": "904a2929577b630b70c4ff837311d7e2b3b1bcc28fc2371bc40e26472c0c0861",
+      "status": "generated_pending_review",
+      "notes": "Розовый фламинго на мелководье. Оба длинных цевочных отдела видны до воды, стопы под водой. 941×1672."
+    },
+    "hummingbird": {
+      "original": "assets-v2/originals/hummingbird.png",
+      "original_sha256": "dc27212fac29cf8ef71b4a739ab7431ec0ac2dba9f6ba7d537992cd61136a3ea",
+      "status": "generated_pending_review",
+      "notes": "Колибри в полёте у цветка. Оба крыла, тонкий клюв и хвост в кадре. 941×1672."
+    },
+    "penguin": {
+      "original": "assets-v2/originals/penguin.png",
+      "original_sha256": "830d05e94c1238b539604599655ff6a6db3515d999daf274269065861e2b2108",
+      "status": "generated_pending_review",
+      "notes": "Императорский пингвин в полный рост на снегу. Оба крыла и лапы различимы. 941×1672."
+    },
+    "great_tit": {
+      "original": "assets-v2/originals/great_tit.png",
+      "original_sha256": "03b083d7288bba1bec5c369822d20f16eea363eec4b75c37da4ac7c3d5ffca64",
+      "status": "generated_pending_review",
+      "notes": "Большая синица на ветке. Видны белые щёки и чёрная полоса на жёлтой груди. 941×1672."
+    },
+    "swallow": {
+      "original": "assets-v2/originals/swallow.png",
+      "original_sha256": "8dc8518334653bcfeb1fa5f0ea6142f830ba22eec9a65009429d69172ff385de",
+      "status": "generated_pending_review",
+      "notes": "Деревенская ласточка целиком. Видны рыжее горло и удлинённые крайние перья хвоста. 941×1672."
+    },
+    "seagull": {
+      "original": "assets-v2/originals/seagull.png",
+      "original_sha256": "75b48938cdf47c1307234e772ebfd2ec9985cded35bbfe4bbe3976eb02967bbb",
+      "status": "generated_pending_review",
+      "notes": "Серебристая чайка в профиль. Видны розовые лапы, серые крылья и красное пятно на клюве. 941×1672."
+    },
+    "bullfinch": {
+      "original": "assets-v2/originals/bullfinch.png",
+      "original_sha256": "d1efc767e06a33a46f7b68fedf01dba61dcf32bdfa6a74607ecd7db1f2aed4d0",
+      "status": "generated_pending_review",
+      "notes": "Взрослый самец снегиря на ветке. Хорошо видны красная грудь, чёрная шапочка и короткий клюв. 941×1672."
+    },
+    "butterfly": {
+      "original": "assets-v2/originals/butterfly.png",
+      "original_sha256": "fe90db1b8772b8ce21a89b139d4d7c96225daf0fc33e718e34a550f8ec7d32a3",
+      "status": "generated_pending_review",
+      "notes": "Махаон с раскрытыми крыльями. Видны оба усика, красные пятна и хвостики задних крыльев. 941×1672."
+    },
+    "bee": {
+      "original": "assets-v2/originals/bee.png",
+      "original_sha256": "d7ce23de5cb6a72cb39d86b4bda8e0ac5447e65f05281f430e26e9c0b0f262ea",
+      "status": "generated_pending_review",
+      "notes": "Медоносная пчела на цветке. Видны усики, прозрачные крылья и полосатое брюшко. 941×1672."
+    },
+    "ant": {
+      "original": "assets-v2/originals/ant.png",
+      "original_sha256": "7c1166156f27d773997f60c4d152fe3f05e5e99ac94858802f08edf49c93ef24",
+      "status": "generated_pending_review",
+      "notes": "Лесной муравей сбоку на коре. Видны оба усика и три ближние ноги, дальние частично перекрыты. 941×1672."
+    },
+    "ladybird": {
+      "original": "assets-v2/originals/ladybird.png",
+      "original_sha256": "41aaec59cc81f1569c91fd6e54c0a5ba94a020e68296dd5a2835e7c5e16f748c",
+      "status": "generated_pending_review",
+      "notes": "Семиточечная божья коровка на листе. Три пятна на ближнем надкрылье и общее пятно у основания, дальнее надкрылье видно частично. 941×1672."
+    },
+    "dragonfly": {
+      "original": "assets-v2/originals/dragonfly.png",
+      "original_sha256": "6651a4fb7ba182e407fa40f05b545445f3f30a31818938454ef94cd2aef6b49d",
+      "status": "generated_pending_review",
+      "notes": "Стрекоза на травинке. Все четыре прозрачных крыла и длинное брюшко в кадре. 941×1672."
+    },
+    "beetle": {
+      "original": "assets-v2/originals/beetle.png",
+      "original_sha256": "8357d132047d8d1355eae03b16cbc7534f2580b224756d4b2ca00fb68742e12e",
+      "status": "generated_pending_review",
+      "notes": "Жук-олень на стволе, третья попытка. Различимы три пары ног, оба усика и крупные челюсти. 941×1672."
+    },
+    "grasshopper": {
+      "original": "assets-v2/originals/grasshopper.png",
+      "original_sha256": "eb845b5170f05206e5491e0bc0bf8f991a981884080df8c6e31c4cb16a26ab2c",
+      "status": "generated_pending_review",
+      "notes": "Зелёный кузнечик в профиль. Длинные усики и задние ноги в кадре. 941×1672."
+    },
+    "snail": {
+      "original": "assets-v2/originals/snail.png",
+      "original_sha256": "e66420b853cfb414eb029449e6385e1752f5b00a6a84d9b751d6fb8e5a534350",
+      "status": "generated_pending_review",
+      "notes": "Виноградная улитка на мху. Спиральная раковина и две пары щупалец полностью видны. 941×1672."
+    },
+    "spider": {
+      "original": "assets-v2/originals/spider.png",
+      "original_sha256": "f90f03e0d8ab82af2a024b37e9202b5cd2779b548fc670046e79bb275f72e2b3",
+      "status": "generated_pending_review",
+      "notes": "Паук-крестовик целиком на паутине. Видны восемь ног и крест на брюшке. 941×1672."
+    },
+    "mosquito": {
+      "original": "assets-v2/originals/mosquito.png",
+      "original_sha256": "a3d6da0f31e3a00cd6f7de0a37815a972077f954260d2c8f78753fe45cea7258",
+      "status": "generated_pending_review",
+      "notes": "Взрослый комар целиком на листе. Видны шесть ног, дальняя передняя визуально пересекается с хоботком. 941×1672."
+    },
+    "caterpillar": {
+      "original": "assets-v2/originals/caterpillar.png",
+      "original_sha256": "8f2c58829a5ac204849d3471bb1b4c7c09b8020955d31d968d8fb05d194092d4",
+      "status": "generated_pending_review",
+      "notes": "Гусеница махаона целиком на стебле, видны характерные чёрные полосы и оранжевые пятна. 941×1672."
+    },
+    "earthworm": {
+      "original": "assets-v2/originals/earthworm.png",
+      "original_sha256": "36015e965a8961fb5bc0b13526b12b61af74a2269c2857d18f96300c0b102d00",
+      "status": "generated_pending_review",
+      "notes": "Дождевой червь целиком на почве, различимы кольца и поясок. 941×1672."
+    },
+    "snake": {
+      "original": "assets-v2/originals/snake.png",
+      "original_sha256": "5f7f690372c015d0546b5fd2165d1368210277bc39a00d2271612a1be5a9fc51",
+      "status": "generated_pending_review",
+      "notes": "Уж на камне у воды, видны жёлтое пятно, раздвоенный язык и весь хвост. Изгиб тела близко к левому краю. 941×1672."
+    },
+    "lizard": {
+      "original": "assets-v2/originals/lizard.png",
+      "original_sha256": "563ed3cf05905a2f34e6e482ccb1a27ef25dd55986fb081a55f2932c9918769d",
+      "status": "generated_pending_review",
+      "notes": "Прыткая ящерица целиком, хорошо видны пятнистые бока и хвост. Дальняя задняя лапа частично скрыта. 941×1672."
+    },
+    "chameleon": {
+      "original": "assets-v2/originals/chameleon.png",
+      "original_sha256": "7ca0b852336f0822530239d1b3be0da3772f157fc830c692b856dc771c226ae5",
+      "status": "generated_pending_review",
+      "notes": "Взрослый хамелеон на ветке. В кадре все четыре лапы, гребень и свёрнутый хвост. 941×1672."
+    }
+  },
+  "blocked": {
+    "crayfish": {
+      "attempts": 3,
+      "reason": "long_antenna_cropped_in_all_three_attempts"
+    },
+    "whale": {
+      "attempts": 3,
+      "reason": "breaching_with_tail_hidden_underwater"
+    },
+    "shark": {
+      "attempts": 3,
+      "reason": "incorrect_or_indistinct_gill_slit_count"
+    },
+    "octopus": {
+      "attempts": 3,
+      "reason": "arm_count_uncertain_or_arm_cropped"
+    },
+    "peacock": {
+      "attempts": 3,
+      "reason": "train_cropped_in_all_three_attempts"
+    },
+    "fly": {
+      "attempts": 3,
+      "reason": "uncertain_leg_count_or_attachment"
+    },
+    "mouse": {
+      "attempts": 4,
+      "reason": "dorsal_stripe_unclear_tail_tip_obscured"
+    },
+    "scorpion": {
+      "attempts": 4,
+      "reason": "four_pairs_of_walking_legs_not_distinguishable"
+    },
+    "crocodile": {
+      "attempts": 4,
+      "reason": "tail_tip_merges_into_sand_forefoot_uncertain"
+    }
+  }
+}

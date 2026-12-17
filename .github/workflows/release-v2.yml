@@ -1,0 +1,111 @@
+name: Zveryata 2.0 signed APK
+on:
+  workflow_dispatch:
+    inputs:
+      content_set:
+        description: "Which photo collection to sign?"
+        required: true
+        type: choice
+        default: legacy59
+        options:
+          - legacy59
+          - generated142
+permissions:
+  contents: read
+concurrency:
+  group: zveryata-v2-signed-release
+  cancel-in-progress: false
+jobs:
+  signed-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      CONTENT_SET: ${{ inputs.content_set }}
+      ZVERYATA_KEYSTORE_B64: ${{ secrets.ZVERYATA_KEYSTORE_B64 }}
+      ZVERYATA_KEYSTORE_PASSWORD: ${{ secrets.ZVERYATA_KEYSTORE_PASSWORD }}
+      ZVERYATA_KEY_ALIAS: ${{ secrets.ZVERYATA_KEY_ALIAS }}
+      ZVERYATA_KEY_PASSWORD: ${{ secrets.ZVERYATA_KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refuse unsigned or unconfigured release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$ZVERYATA_KEYSTORE_B64"
+          test -n "$ZVERYATA_KEYSTORE_PASSWORD"
+          test -n "$ZVERYATA_KEY_ALIAS"
+          test -n "$ZVERYATA_KEY_PASSWORD"
+          printf '%s' "$ZVERYATA_KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/zveryata-release.jks"
+          test -s "$RUNNER_TEMP/zveryata-release.jks"
+      - name: Stage the selected offline photographs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+          if [ "$CONTENT_SET" = legacy59 ]; then
+            python3 scripts/sync_assets.py
+            python3 scripts/package_content_v2.py --mode preview
+            python3 scripts/validate_catalog_v2.py
+          elif [ "$CONTENT_SET" = generated142 ]; then
+            # The full release still requires 142 independently approved images.
+            python3 scripts/package_content_v2.py --mode release
+          else
+            echo "Unsupported content set: $CONTENT_SET" >&2
+            exit 1
+          fi
+          python3 -m unittest discover -s tests -p 'test_*v2.py' -v
+      - name: Test Kotlin logic, lint and build release APK
+        run: gradle :app:testDebugUnitTest :app:lintRelease :app:assembleRelease --stacktrace
+      - name: Sign and verify selected APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_apk="app/build/outputs/apk/release/app-release-unsigned.apk"
+          test -s "$source_apk"
+          tools_dir="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          signer="$tools_dir/apksigner"
+          test -x "$signer"
+          mkdir -p dist
+          target_apk="dist/Zveryata-2.0-${CONTENT_SET}-signed.apk"
+          "$signer" sign --ks "$RUNNER_TEMP/zveryata-release.jks" \
+            --ks-pass env:ZVERYATA_KEYSTORE_PASSWORD \
+            --ks-key-alias "$ZVERYATA_KEY_ALIAS" \
+            --key-pass env:ZVERYATA_KEY_PASSWORD \
+            --out "$target_apk" "$source_apk"
+          "$signer" verify --verbose --print-certs "$target_apk"
+          python3 - "$target_apk" "$CONTENT_SET" <<'PY'
+          import json, sys, zipfile
+          apk_path, variant = sys.argv[1:]
+          expected = 59 if variant == "legacy59" else 142
+          expected_mode = "preview" if variant == "legacy59" else "release"
+          with zipfile.ZipFile(apk_path) as z:
+              assert z.testzip() is None
+              names = set(z.namelist())
+              catalog = json.loads(z.read("assets/catalog.json"))
+              assert catalog["content_mode"] == expected_mode
+              assert len(catalog["cards"]) == expected
+              for card in catalog["cards"]:
+                  assert "assets/images/" + card["asset"] in names
+              assert len([name for name in names
+                          if name.startswith("assets/images/") and name.endswith(".webp")]) == expected
+              if variant == "legacy59":
+                  assert catalog["cards"][0]["asset"] == "01-arich.webp"
+          PY
+          sha256sum "$target_apk" > "$target_apk.sha256"
+      - name: Upload verified signed APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: zveryata-2-0-signed-${{ inputs.content_set }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 30
